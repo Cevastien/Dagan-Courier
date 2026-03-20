@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity"
+           minHeight="-Infinity" minWidth="-Infinity"
+           prefHeight="340.0" prefWidth="420.0"
+           styleClass="transparent"
+           stylesheets="@loginDesign.css"
+           xmlns="http://javafx.com/javafx/22"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.courierservice.IdentityVerificationController">
+    <children>
+        <AnchorPane styleClass="verify-card">
+            <children>
+
+                <!-- Header -->
+                <HBox alignment="CENTER" layoutX="0.0" layoutY="0.0"
+                      prefHeight="48.0" prefWidth="420.0" styleClass="verify-header">
+                    <children>
+                        <FontIcon iconLiteral="fas-shield-alt" iconColor="white" iconSize="16"/>
+                        <Label text="Identity Verification" textFill="WHITE">
+                            <font><Font name="Inter 18pt Bold" size="16.0"/></font>
+                            <HBox.margin><Insets left="8.0"/></HBox.margin>
+                        </Label>
+                    </children>
+                </HBox>
+
+                <!-- Body -->
+                <VBox layoutX="0.0" layoutY="48.0" prefWidth="420.0" spacing="0.0"
+                      styleClass="verify-body">
+                    <children>
+
+                        <!-- Warning banner -->
+                        <HBox styleClass="verify-warning" alignment="CENTER_LEFT" spacing="10.0">
+                            <VBox.margin><Insets top="16.0" left="20.0" right="20.0"/></VBox.margin>
+                            <children>
+                                <FontIcon iconLiteral="fas-exclamation-triangle" iconColor="#c0392b" iconSize="16"/>
+                                <VBox spacing="2.0">
+                                    <children>
+                                        <Label text="Too many failed attempts detected." styleClass="verify-warning-title"/>
+                                        <Label text="Please verify your identity to continue." styleClass="verify-warning-subtitle"/>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+
+                        <!-- Account info -->
+                        <HBox alignment="CENTER_LEFT" spacing="8.0">
+                            <VBox.margin><Insets top="14.0" left="20.0" right="20.0"/></VBox.margin>
+                            <children>
+                                <FontIcon iconLiteral="fas-user-circle" iconColor="#888" iconSize="14"/>
+                                <Label text="Account:" styleClass="verify-label"/>
+                                <Label fx:id="maskedEmailLabel" text="" styleClass="verify-email"/>
+                            </children>
+                        </HBox>
+
+                        <!-- Instruction -->
+                        <Label text="Type your full name exactly as registered:" styleClass="verify-instruction">
+                            <VBox.margin><Insets top="14.0" left="20.0" right="20.0"/></VBox.margin>
+                        </Label>
+
+                        <!-- Input -->
+                        <TextField fx:id="fullNameInput"
+                                   promptText="Enter your full name"
+                                   styleClass="fields">
+                            <VBox.margin><Insets top="6.0" left="20.0" right="20.0"/></VBox.margin>
+                        </TextField>
+
+                        <!-- Error label -->
+                        <Label fx:id="errorLabel" text="" styleClass="verify-error" maxWidth="Infinity">
+                            <VBox.margin><Insets top="4.0" left="20.0" right="20.0"/></VBox.margin>
+                        </Label>
+
+                        <!-- Buttons -->
+                        <HBox alignment="CENTER" spacing="12.0">
+                            <VBox.margin><Insets top="16.0" bottom="16.0"/></VBox.margin>
+                            <children>
+                                <Button fx:id="cancelBtn"
+                                        mnemonicParsing="false"
+                                        onAction="#cancel"
+                                        prefHeight="36.0" prefWidth="160.0"
+                                        styleClass="verify-cancel-btn"
+                                        text="Cancel"/>
+                                <Button fx:id="verifyBtn"
+                                        mnemonicParsing="false"
+                                        onAction="#verify"
+                                        prefHeight="36.0" prefWidth="160.0"
+                                        styleClass="verify-btn"
+                                        text="Verify Identity"/>
+                            </children>
+                        </HBox>
+
+                    </children>
+                </VBox>
+
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>

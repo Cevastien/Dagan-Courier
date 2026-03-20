@@ -1,0 +1,462 @@
+[2026-03-15 01:11:57] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 01:11:59] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-15 01:11:59] ACCOUNT_LOCKED | Account locked after failed identity verification: admin@dagan.com
+[2026-03-15 01:12:02] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:12:05] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:12:06] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:12:13] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:14:59] LOGIN_FAILED | No account found for email: princess@planas.com
+[2026-03-15 01:15:01] LOGIN_FAILED | No account found for email: princess@planas.com
+[2026-03-15 01:15:03] LOGIN_FAILED | No account found for email: princess@planas.com
+[2026-03-15 01:15:35] LOGIN_FAILED | No account found for email: princess@planas.com
+[2026-03-15 01:15:45] LOGIN_FAILED | No account found for email: princess@planas.com
+[2026-03-15 01:15:57] LOGIN_FAILED | No account found for email: princess@planas.com
+[2026-03-15 01:16:47] LOGIN_FAILED | No account found for email: princess@planas.com
+[2026-03-15 01:19:03] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:19:13] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:19:18] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:19:25] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:35:32] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:35:34] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 01:35:43] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 12:34:16] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 12:39:13] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 12:39:17] BACKUP_CODES_GENERATED | User ID 1 generated new backup codes.
+[2026-03-15 12:40:51] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 12:40:54] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-15 12:40:54] ACCOUNT_LOCKED | Account locked after failed identity verification: admin@dagan.com
+[2026-03-15 12:40:56] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 12:41:00] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 12:42:25] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 12:42:33] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 12:42:35] BACKUP_CODES_GENERATED | User ID 1 generated new backup codes.
+[2026-03-15 12:50:21] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 12:50:23] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-15 12:50:23] ACCOUNT_LOCKED | Account locked after failed identity verification: admin@dagan.com
+[2026-03-15 12:50:25] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 12:51:16] BACKUP_CODE_USED | User ID 1 used a backup code successfully.
+[2026-03-15 12:51:16] ACCOUNT_UNLOCKED | Account self-unlocked using backup code: admin@dagan.com
+[2026-03-15 12:51:26] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 12:51:28] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-15 12:51:28] ACCOUNT_LOCKED | Account locked after failed identity verification: admin@dagan.com
+[2026-03-15 12:51:29] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 12:58:02] LOGIN_FAILED | No account found for email: admin@dagan.c
+[2026-03-15 12:58:03] LOGIN_FAILED | No account found for email: admin@dagan.c
+[2026-03-15 12:58:08] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 12:59:14] BACKUP_CODE_USED | User ID 1 used a backup code successfully.
+[2026-03-15 12:59:14] ACCOUNT_UNLOCKED | Account self-unlocked using backup code: admin@dagan.com
+[2026-03-15 13:01:15] PASSWORD_CHANGED | Driver changed forced password. User ID: 1
+[2026-03-15 13:01:18] BACKUP_CODES_GENERATED | User ID 1 generated new backup codes.
+[2026-03-15 13:13:42] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 13:13:44] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-15 13:13:44] ACCOUNT_LOCKED | Account locked after failed identity verification: admin@dagan.com
+[2026-03-15 13:13:49] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 13:14:31] BACKUP_CODE_FAILED | User ID 1 submitted an invalid or already-used backup code.
+[2026-03-15 13:14:31] UNLOCK_FAILED | Invalid backup code used for unlock attempt: admin@dagan.com
+[2026-03-15 13:14:39] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 13:14:58] BACKUP_CODE_USED | User ID 1 used a backup code successfully.
+[2026-03-15 13:14:58] ACCOUNT_UNLOCKED | Account self-unlocked using backup code: admin@dagan.com
+[2026-03-15 13:15:30] PASSWORD_CHANGED | Password changed. User ID: 1 Role: admin
+[2026-03-15 13:22:19] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 13:22:30] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-15 13:22:30] ACCOUNT_LOCKED | Account locked after failed identity verification: admin@dagan.com
+[2026-03-15 13:22:41] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 13:28:11] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 13:28:47] BACKUP_CODE_USED | User ID 1 used a backup code successfully.
+[2026-03-15 13:28:47] ACCOUNT_UNLOCKED | Account unlocked via backup code: a***n@dagan.com | Role: admin
+[2026-03-15 13:29:18] PASSWORD_CHANGED | Password changed. User ID: 1 Role: admin
+[2026-03-15 13:29:40] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 13:50:58] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 14:02:33] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 14:03:14] LOGIN_FAILED | No account found for email: driver
+[2026-03-15 14:03:15] LOGIN_FAILED | No account found for email: driver
+[2026-03-15 14:03:16] LOGIN_FAILED | No account found for email: driver
+[2026-03-15 14:29:49] LOGIN_FAILED | No account found for email: jose.carlos@gmail.com
+[2026-03-15 14:29:50] LOGIN_FAILED | No account found for email: jose.carlos@gmail.com
+[2026-03-15 14:29:51] LOGIN_FAILED | No account found for email: jose.carlos@gmail.com
+[2026-03-15 14:34:01] LOGIN_FAILED | No account found for email: jose.carlos@gmail.com
+[2026-03-15 14:34:08] LOGIN_FAILED | No account found for email: jose.carlos@gmail.com
+[2026-03-15 14:34:44] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 14:34:47] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-15 14:34:47] ACCOUNT_LOCKED | Account locked after failed identity verification: admin@dagan.com
+[2026-03-15 14:34:59] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 14:36:10] BACKUP_CODE_USED | User ID 1 used a backup code successfully.
+[2026-03-15 14:36:10] ACCOUNT_UNLOCKED | Account unlocked via backup code: a***n@dagan.com | Role: admin
+[2026-03-15 14:36:40] PASSWORD_CHANGED | Password changed. User ID: 1 Role: admin
+[2026-03-15 14:37:56] LOGIN_FAILED | No account found for email: customer123
+[2026-03-15 14:37:58] LOGIN_FAILED | No account found for email: customer123
+[2026-03-15 14:37:59] LOGIN_FAILED | No account found for email: customer123
+[2026-03-15 14:39:43] LOGIN_FAILED | Wrong password attempt 1/3 for: juan@email.com
+[2026-03-15 14:39:44] LOGIN_FAILED | Wrong password attempt 2/3 for: juan@email.com
+[2026-03-15 14:39:44] ACCOUNT_LOCKED | Account locked after failed identity verification: juan@email.com
+[2026-03-15 14:39:46] LOGIN_BLOCKED | Locked account login attempt: juan@email.com
+[2026-03-15 14:41:11] LOGIN_BLOCKED | Locked account login attempt: juan@email.com
+[2026-03-15 14:41:39] LOGIN_FAILED | No account found for email: dagan@admin.com
+[2026-03-15 14:41:58] LOGIN_FAILED | No account found for email: dagan@admin.com
+[2026-03-15 14:42:00] LOGIN_FAILED | No account found for email: dagan@admin.com
+[2026-03-15 14:42:08] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 14:42:49] LOGIN_FAILED | No account found for email: juan@gmail.com
+[2026-03-15 14:42:50] LOGIN_FAILED | No account found for email: juan@gmail.com
+[2026-03-15 14:43:03] LOGIN_BLOCKED | Locked account login attempt: juan@email.com
+[2026-03-15 14:49:19] LOGIN_SUCCESS | Successful login for: ramon@driver.com Role: driver
+[2026-03-15 14:50:00] PASSWORD_CHANGED | Password changed. User ID: 7 Role: driver
+[2026-03-15 14:50:02] BACKUP_CODES_GENERATED | User ID 7 generated new backup codes.
+[2026-03-15 15:03:32] LOGIN_SUCCESS | Successful login for: ramon@driver.com Role: driver
+[2026-03-15 15:07:32] LOGIN_SUCCESS | Successful login for: ramon1@driver.com Role: driver
+[2026-03-15 15:08:01] LOGIN_FAILED | No account found for email: ramon@driver.com
+[2026-03-15 15:08:03] LOGIN_FAILED | No account found for email: ramon@driver.com
+[2026-03-15 15:30:06] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 15:30:07] LOGIN_ERROR | Exception during login for admin@dagan.com: Error resolving onAction='#saveEmail', either the event handler is not in the Namespace or there is an error in the script.
+/C:/laragon/www/CourierService/target/classes/com/example/courierservice/AdminForm.fxml:376
+
+[2026-03-15 15:33:42] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 15:39:45] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 15:40:37] BACKUP_CODES_GENERATED | User ID 2 generated new backup codes.
+[2026-03-15 15:40:37] ADMIN_RESET_CODES | Admin ID 1 reset backup codes for: juan@email.com (User ID: 2)
+[2026-03-15 15:41:22] LOGIN_FAILED | Wrong password attempt 1/3 for: juan@email.com
+[2026-03-15 15:41:23] LOGIN_FAILED | Wrong password attempt 2/3 for: juan@email.com
+[2026-03-15 15:41:23] ACCOUNT_LOCKED | Account locked after failed identity verification: juan@email.com
+[2026-03-15 15:41:25] LOGIN_BLOCKED | Locked account login attempt: juan@email.com
+[2026-03-15 15:52:39] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 15:52:40] LOGIN_ERROR | Exception during login for admin@dagan.com: Error resolving onAction='#toggleNewPasswordVisibility', either the event handler is not in the Namespace or there is an error in the script.
+/C:/laragon/www/CourierService/target/classes/com/example/courierservice/AdminForm.fxml:364
+
+[2026-03-15 15:57:38] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 15:57:40] LOGIN_ERROR | Exception during login for admin@dagan.com: Error resolving onAction='#toggleNewPasswordVisibility', either the event handler is not in the Namespace or there is an error in the script.
+/C:/laragon/www/CourierService/target/classes/com/example/courierservice/AdminForm.fxml:364
+
+[2026-03-15 16:04:53] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 16:06:41] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 16:08:32] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 16:19:25] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 16:20:20] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-15 16:20:20] ACCOUNT_LOCKED | Account locked after failed identity verification: admin@dagan.com
+[2026-03-15 16:20:31] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:21:07] BACKUP_CODE_FAILED | User ID 1 submitted an invalid or already-used backup code.
+[2026-03-15 16:21:07] UNLOCK_FAILED | Invalid backup code for unlock attempt on: a***n@dagan.com
+[2026-03-15 16:22:05] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:22:51] BACKUP_CODE_FAILED | User ID 1 submitted an invalid or already-used backup code.
+[2026-03-15 16:22:51] UNLOCK_FAILED | Invalid backup code for unlock attempt on: a***n@dagan.com
+[2026-03-15 16:23:14] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:24:04] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:24:29] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:24:56] BACKUP_CODE_FAILED | User ID 1 submitted an invalid or already-used backup code.
+[2026-03-15 16:24:56] UNLOCK_FAILED | Invalid backup code for unlock attempt on: a***n@dagan.com
+[2026-03-15 16:25:02] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:25:36] BACKUP_CODE_FAILED | User ID 1 submitted an invalid or already-used backup code.
+[2026-03-15 16:25:36] UNLOCK_FAILED | Invalid backup code for unlock attempt on: a***n@dagan.com
+[2026-03-15 16:25:47] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:25:54] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:26:11] BACKUP_CODE_FAILED | User ID 1 submitted an invalid or already-used backup code.
+[2026-03-15 16:26:11] UNLOCK_FAILED | Invalid backup code for unlock attempt on: a***n@dagan.com
+[2026-03-15 16:26:24] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:27:09] BACKUP_CODE_FAILED | User ID 1 submitted an invalid or already-used backup code.
+[2026-03-15 16:27:09] UNLOCK_FAILED | Invalid backup code for unlock attempt on: a***n@dagan.com
+[2026-03-15 16:27:18] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:27:55] BACKUP_CODE_USED | User ID 1 used a backup code successfully.
+[2026-03-15 16:27:55] ACCOUNT_UNLOCKED | Account unlocked via backup code: a***n@dagan.com | Role: admin
+[2026-03-15 16:28:48] PASSWORD_CHANGED | Password changed. User ID: 1 Role: admin
+[2026-03-15 16:29:34] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 16:29:36] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-15 16:29:36] ACCOUNT_LOCKED | Account locked after failed identity verification: admin@dagan.com
+[2026-03-15 16:29:42] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:29:45] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:30:00] LOGIN_BLOCKED | Locked account login attempt: admin@dagan.com
+[2026-03-15 16:30:21] BACKUP_CODE_USED | User ID 1 used a backup code successfully.
+[2026-03-15 16:30:21] ACCOUNT_UNLOCKED | Account unlocked via backup code: a***n@dagan.com | Role: admin
+[2026-03-15 16:30:38] PASSWORD_CHANGED | Password changed. User ID: 1 Role: admin
+[2026-03-15 16:30:52] LOGIN_SUCCESS | Successful login for: admin@dagan.com Role: admin
+[2026-03-15 16:31:16] LOGIN_SUCCESS | Successful login for: ramon1@driver.com Role: driver
+[2026-03-15 17:30:03] LOGIN_ERROR | Exception during login for juan@email.com: Cannot invoke "java.sql.Connection.prepareStatement(String)" because "this.connect" is null
+[2026-03-15 19:38:43] LOGIN_BLOCKED | Locked account login attempt: juan@email.com
+[2026-03-15 19:41:46] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-15 19:45:34] LOGIN_SUCCESS | Successful login for: testcustomer@email.com Role: Customer
+[2026-03-15 19:45:36] BACKUP_CODES_GENERATED | User ID 25 generated new backup codes.
+[2026-03-15 19:47:29] LOGIN_SUCCESS | Successful login for: testadmin@dagan.com Role: Admin
+[2026-03-15 19:47:31] BACKUP_CODES_GENERATED | User ID 24 generated new backup codes.
+[2026-03-15 19:50:54] LOGIN_SUCCESS | Successful login for: testdriver@driver.com Role: Driver
+[2026-03-15 19:50:56] BACKUP_CODES_GENERATED | User ID 26 generated new backup codes.
+[2026-03-15 19:52:21] LOGIN_SUCCESS | Successful login for: testcustomer@email.com Role: Customer
+[2026-03-15 19:53:34] PASSWORD_CHANGED | Customer testcustomer@email.com successfully changed their password.
+[2026-03-15 19:57:53] LOGIN_SUCCESS | Successful login for: testdriver@driver.com Role: Driver
+[2026-03-15 20:00:03] LOGIN_SUCCESS | Successful login for: testcustomer@email.com Role: Customer
+[2026-03-15 20:14:48] LOGIN_SUCCESS | Successful login for: testcustomer@email.com Role: Customer
+[2026-03-15 20:20:24] LOGIN_SUCCESS | Successful login for: testadmin@dagan.com Role: Admin
+[2026-03-15 20:23:46] LOGIN_SUCCESS | Successful login for: testadmin@dagan.com Role: Admin
+[2026-03-15 20:26:15] LOGIN_SUCCESS | Successful login for: testcustomer@email.com Role: Customer
+[2026-03-15 20:28:51] LOGIN_SUCCESS | Successful login for: testadmin@dagan.com Role: Admin
+[2026-03-15 20:31:18] LOGIN_SUCCESS | Successful login for: testcustomer@email.com Role: Customer
+[2026-03-15 20:31:57] LOGIN_SUCCESS | Successful login for: testcustomer@email.com Role: Customer
+[2026-03-15 20:34:52] LOGIN_SUCCESS | Successful login for: testcustomer@email.com Role: Customer
+[2026-03-15 20:51:15] LOGIN_FAILED | Wrong password attempt 1/3 for: maria.driver@gmail.com
+[2026-03-15 20:51:16] LOGIN_FAILED | Wrong password attempt 2/3 for: maria.driver@gmail.com
+[2026-03-15 20:51:16] ACCOUNT_LOCKED | Account locked after failed identity verification: maria.driver@gmail.com
+[2026-03-15 20:51:18] LOGIN_BLOCKED | Locked account login attempt: maria.driver@gmail.com
+[2026-03-15 20:51:21] LOGIN_BLOCKED | Locked account login attempt: maria.driver@gmail.com
+[2026-03-15 20:51:21] LOGIN_BLOCKED | Locked account login attempt: maria.driver@gmail.com
+[2026-03-15 21:02:18] LOGIN_SUCCESS | Successful login for: testcustomer@email.com Role: Customer
+[2026-03-15 21:03:25] SECURITY_LOGOUT | Customer testcustomer@email.com force-logged out after 3 incorrect password attempts during password change.
+[2026-03-15 21:04:19] LOGIN_BLOCKED | Locked account login attempt: maria.driver@gmail.com
+[2026-03-15 21:07:16] LOGIN_FAILED | Wrong password attempt 1/3 for: testdriver@driver.com
+[2026-03-15 21:07:19] LOGIN_FAILED | Wrong password attempt 2/3 for: testdriver@driver.com
+[2026-03-15 21:07:19] ACCOUNT_LOCKED | Account locked after failed identity verification: testdriver@driver.com
+[2026-03-15 21:07:23] LOGIN_BLOCKED | Locked account login attempt: testdriver@driver.com
+[2026-03-15 21:08:00] BACKUP_CODE_USED | User ID 26 used a backup code successfully.
+[2026-03-15 21:08:00] ACCOUNT_UNLOCKED | Account unlocked via backup code: t***r@driver.com | Role: Driver
+[2026-03-15 21:14:34] LOGIN_FAILED | Wrong password attempt 1/3 for: testdriver@driver.com
+[2026-03-15 21:14:35] LOGIN_FAILED | Wrong password attempt 2/3 for: testdriver@driver.com
+[2026-03-15 21:14:35] ACCOUNT_LOCKED | Account locked after failed identity verification: testdriver@driver.com
+[2026-03-15 21:14:39] LOGIN_BLOCKED | Locked account login attempt: testdriver@driver.com
+[2026-03-15 21:15:36] BACKUP_CODE_USED | User ID 26 used a backup code successfully.
+[2026-03-15 21:15:36] ACCOUNT_UNLOCKED | Account unlocked via backup code: t***r@driver.com | Role: Driver
+[2026-03-15 21:19:17] LOGIN_FAILED | Wrong password attempt 1/3 for: testdriver@driver.com
+[2026-03-15 21:19:18] LOGIN_FAILED | Wrong password attempt 2/3 for: testdriver@driver.com
+[2026-03-15 21:19:18] ACCOUNT_LOCKED | Account locked after failed identity verification: testdriver@driver.com
+[2026-03-15 21:19:20] LOGIN_BLOCKED | Locked account login attempt: testdriver@driver.com
+[2026-03-15 21:19:47] BACKUP_CODE_USED | User ID 26 used a backup code successfully.
+[2026-03-15 21:19:47] ACCOUNT_UNLOCKED | Account unlocked via backup code: t***r@driver.com | Role: Driver
+[2026-03-15 21:23:17] LOGIN_FAILED | Wrong password attempt 1/3 for: testdriver@driver.com
+[2026-03-15 21:23:19] LOGIN_FAILED | Wrong password attempt 2/3 for: testdriver@driver.com
+[2026-03-15 21:23:19] ACCOUNT_LOCKED | Account locked after failed identity verification: testdriver@driver.com
+[2026-03-15 21:23:20] LOGIN_BLOCKED | Locked account login attempt: testdriver@driver.com
+[2026-03-15 21:23:40] LOGIN_BLOCKED | Locked account login attempt: testdriver@driver.com
+[2026-03-15 21:24:00] BACKUP_CODE_USED | User ID 26 used a backup code successfully.
+[2026-03-15 21:24:00] ACCOUNT_UNLOCKED | Account unlocked via backup code: t***r@driver.com | Role: Driver
+[2026-03-15 21:25:29] LOGIN_FAILED | Wrong password attempt 1/3 for: testdriver@driver.com
+[2026-03-15 21:25:30] LOGIN_FAILED | Wrong password attempt 2/3 for: testdriver@driver.com
+[2026-03-15 21:25:30] ACCOUNT_LOCKED | Account locked after failed identity verification: testdriver@driver.com
+[2026-03-15 21:25:32] LOGIN_BLOCKED | Locked account login attempt: testdriver@driver.com
+[2026-03-15 21:25:57] BACKUP_CODE_USED | User ID 26 used a backup code successfully.
+[2026-03-15 21:25:57] ACCOUNT_UNLOCKED | Account unlocked via backup code: t***r@driver.com | Role: Driver
+[2026-03-15 22:07:40] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-15 22:07:41] BACKUP_CODES_GENERATED | User ID 1 generated new backup codes.
+[2026-03-16 01:21:15] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 01:24:21] LOGIN_FAILED | Wrong password attempt 1/3 for: admin@dagan.com
+[2026-03-16 01:24:22] LOGIN_FAILED | Wrong password attempt 2/3 for: admin@dagan.com
+[2026-03-16 01:24:26] LOGIN_BLOCKED | Locked account: admin@dagan.com
+[2026-03-16 01:25:21] BACKUP_CODE_USED | User ID 1 used a backup code successfully.
+[2026-03-16 01:25:21] ACCOUNT_UNLOCKED | Unlocked: a***n@dagan.com Role: Admin
+[2026-03-16 01:25:49] PASSWORD_CHANGED | Password changed. User ID: 1 Role: Admin
+[2026-03-16 01:26:29] LOGIN_SUCCESS | Login: juan.dela.cruz@email.com Role: Customer
+[2026-03-16 01:26:31] BACKUP_CODES_GENERATED | User ID 2 generated new backup codes.
+[2026-03-16 01:33:28] LOGIN_SUCCESS | Login: maria.santos@email.com Role: Customer
+[2026-03-16 01:33:29] BACKUP_CODES_GENERATED | User ID 3 generated new backup codes.
+[2026-03-16 01:34:33] LOGIN_SUCCESS | Login: maria.santos@email.com Role: Customer
+[2026-03-16 01:35:11] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-16 01:35:13] BACKUP_CODES_GENERATED | User ID 4 generated new backup codes.
+[2026-03-16 01:40:36] LOGIN_SUCCESS | Login: ana.garcia@driver.com Role: Driver
+[2026-03-16 01:40:37] BACKUP_CODES_GENERATED | User ID 5 generated new backup codes.
+[2026-03-16 01:43:39] LOGIN_SUCCESS | Login: ana.garcia@driver.com Role: Driver
+[2026-03-16 01:52:44] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 01:52:45] BACKUP_CODES_GENERATED | User ID 1 generated new backup codes.
+[2026-03-16 01:53:59] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 01:57:54] LOGIN_SUCCESS | Login: supervisor@dagan.com Role: Admin
+[2026-03-16 01:57:56] BACKUP_CODES_GENERATED | User ID 2 generated new backup codes.
+[2026-03-16 01:58:01] BACKUP_CODES_DISMISSED | User ID 2 closed backup codes window without confirming.
+[2026-03-16 01:58:12] LOGIN_SUCCESS | Login: supervisor@dagan.com Role: Admin
+[2026-03-16 01:58:14] BACKUP_CODES_GENERATED | User ID 2 generated new backup codes.
+[2026-03-16 01:58:20] BACKUP_CODES_DISMISSED | User ID 2 closed backup codes window without confirming.
+[2026-03-16 02:00:14] LOGIN_SUCCESS | Login: supervisor@dagan.com Role: Admin
+[2026-03-16 02:00:15] BACKUP_CODES_GENERATED | User ID 2 generated new backup codes.
+[2026-03-16 02:03:34] LOGIN_SUCCESS | Login: supervisor@dagan.com Role: Admin
+[2026-03-16 02:04:01] LOGIN_FAILED | No account found for email: juan.dela.cruz@email.com
+[2026-03-16 02:04:14] LOGIN_FAILED | No account found for email: juan.dela.cruz@email.com
+[2026-03-16 02:05:11] LOGIN_SUCCESS | Login: juan.delacruz@email.com Role: Customer
+[2026-03-16 02:05:14] BACKUP_CODES_GENERATED | User ID 3 generated new backup codes.
+[2026-03-16 02:06:57] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 02:23:42] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 02:41:04] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 03:00:21] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 03:26:26] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 14:13:22] LOGIN_ERROR | Exception: Cannot invoke "java.sql.Connection.prepareStatement(String)" because "this.connect" is null
+[2026-03-16 14:13:27] LOGIN_ERROR | Exception: Cannot invoke "java.sql.Connection.prepareStatement(String)" because "this.connect" is null
+[2026-03-16 14:13:28] LOGIN_ERROR | Exception: Cannot invoke "java.sql.Connection.prepareStatement(String)" because "this.connect" is null
+[2026-03-16 14:13:42] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 14:15:29] LOGIN_SUCCESS | Login: juan.delacruz@email.com Role: Customer
+[2026-03-16 14:44:14] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 14:47:49] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-16 14:47:51] BACKUP_CODES_GENERATED | User ID 5 generated new backup codes.
+[2026-03-16 14:50:26] SECURITY_LOGOUT | Driver pedro.reyes@driver.com force-logged out.
+[2026-03-16 14:50:48] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-16 14:52:05] LOGIN_SUCCESS | Login: maria.santos@email.com Role: Customer
+[2026-03-16 14:52:07] BACKUP_CODES_GENERATED | User ID 4 generated new backup codes.
+[2026-03-16 14:55:45] LOGIN_FAILED | No account found for email: gfgdfgfdgd@gmail.com
+[2026-03-16 14:55:47] LOGIN_FAILED | No account found for email: gfgdfgfdgd@gmail.com
+[2026-03-16 14:55:57] LOGIN_FAILED | Wrong password attempt 1/3 for: maria.santos@email.com
+[2026-03-16 14:56:07] LOGIN_FAILED | Wrong password attempt 2/3 for: maria.santos@email.com
+[2026-03-16 14:56:11] LOGIN_BLOCKED | Locked account: maria.santos@email.com
+[2026-03-16 14:57:21] LOGIN_SUCCESS | Login: supervisor@dagan.com Role: Admin
+[2026-03-16 14:58:40] ADMIN_UNLOCK | Admin unlocked account ID: 4
+[2026-03-16 14:59:23] LOGIN_FAILED | Wrong password attempt 1/3 for: maria.santos@email.com
+[2026-03-16 14:59:28] LOGIN_FAILED | Wrong password attempt 2/3 for: maria.santos@email.com
+[2026-03-16 14:59:39] LOGIN_BLOCKED | Locked account: maria.santos@email.com
+[2026-03-16 14:59:51] LOGIN_BLOCKED | Locked account: maria.santos@email.com
+[2026-03-16 15:00:36] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 15:00:53] BACKUP_CODES_GENERATED | User ID 4 generated new backup codes.
+[2026-03-16 15:00:53] ADMIN_RESET_CODES | Admin reset backup codes for user ID: 4
+[2026-03-16 15:01:15] LOGIN_SUCCESS | Login: maria.santos@email.com Role: Customer
+[2026-03-16 15:01:54] LOGIN_FAILED | Wrong password attempt 1/3 for: maria.santos@email.com
+[2026-03-16 15:01:55] LOGIN_FAILED | Wrong password attempt 2/3 for: maria.santos@email.com
+[2026-03-16 15:01:56] LOGIN_BLOCKED | Locked account: maria.santos@email.com
+[2026-03-16 15:02:25] BACKUP_CODE_FAILED | User ID 4 submitted an invalid or already-used backup code.
+[2026-03-16 15:02:25] UNLOCK_FAILED | Invalid backup code for: m***s@email.com
+[2026-03-16 15:02:27] LOGIN_BLOCKED | Locked account: maria.santos@email.com
+[2026-03-16 15:02:40] BACKUP_CODE_FAILED | User ID 4 submitted an invalid or already-used backup code.
+[2026-03-16 15:02:40] UNLOCK_FAILED | Invalid backup code for: m***s@email.com
+[2026-03-16 15:03:08] LOGIN_BLOCKED | Locked account: maria.santos@email.com
+[2026-03-16 15:03:26] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 15:03:42] ADMIN_UNLOCK | Admin unlocked account ID: 4
+[2026-03-16 15:04:03] LOGIN_SUCCESS | Login: maria.santos@email.com Role: Customer
+[2026-03-16 20:20:41] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 20:22:58] LOGIN_SUCCESS | Login: juan.delacruz@email.com Role: Customer
+[2026-03-16 20:26:56] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-16 20:29:17] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-16 20:30:10] LOGIN_SUCCESS | Login: juan.delacruz@email.com Role: Customer
+[2026-03-16 20:37:06] CUSTOMER_REGISTERED | New customer: kiarraguradillo@gmail.com
+[2026-03-16 20:37:27] LOGIN_FAILED | No account found for email: kiarraguradillo@gmail,com
+[2026-03-16 20:37:42] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-16 20:37:44] BACKUP_CODES_GENERATED | User ID 7 generated new backup codes.
+[2026-03-17 00:25:27] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-17 00:25:54] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 00:34:38] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 00:53:04] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 01:02:18] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 01:06:43] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 01:09:11] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-17 01:22:23] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-17 01:23:19] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 01:24:56] LOGIN_FAILED | Wrong password attempt 1/3 for: kiarraguradillo@gmail.com
+[2026-03-17 01:25:06] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 01:58:09] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 01:58:10] LOGIN_ERROR | Exception: 
+/C:/laragon/www/CourierService/target/classes/com/example/courierservice/CustomerForm.fxml:199
+
+[2026-03-17 02:00:19] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 02:00:20] LOGIN_ERROR | Exception: 
+/C:/laragon/www/CourierService/target/classes/com/example/courierservice/CustomerForm.fxml:521
+
+[2026-03-17 02:01:50] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 02:08:14] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 02:17:47] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 02:24:10] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 02:24:46] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-17 02:26:26] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 02:27:29] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 02:30:07] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 02:34:33] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 02:41:08] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 02:42:08] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-17 02:42:54] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 02:56:34] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 03:18:10] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 03:26:43] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 03:29:17] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 03:35:40] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 03:38:34] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 12:02:28] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 12:02:55] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 12:03:57] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-17 12:04:27] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 12:13:20] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 12:16:43] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 12:18:33] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 12:20:08] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 12:25:48] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 13:53:03] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 14:06:25] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 14:08:24] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 15:26:01] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 15:29:23] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-17 15:31:56] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-17 15:33:37] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-17 15:34:55] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 00:59:15] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 01:01:28] DRIVER_REGISTERED | New driver: joyce@email.com | District: Poblacion District
+[2026-03-18 01:06:13] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 01:08:13] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-18 01:17:06] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-18 02:26:29] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 02:27:03] LOGIN_SUCCESS | Login: juan.delacruz@email.com Role: Customer
+[2026-03-18 02:27:28] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-18 02:32:41] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 02:33:13] LOGIN_SUCCESS | Login: juan.delacruz@email.com Role: Customer
+[2026-03-18 02:33:47] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-18 02:36:24] CUSTOMER_REGISTERED | New customer: princess10@gmail.com
+[2026-03-18 02:38:10] LOGIN_SUCCESS | Login: princess10@gmail.com Role: Customer
+[2026-03-18 02:38:12] BACKUP_CODES_GENERATED | User ID 10 generated new backup codes.
+[2026-03-18 02:43:02] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 02:56:11] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 03:08:12] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 03:09:19] LOGIN_SUCCESS | Login: kiarraguradillo@gmail.com Role: Customer
+[2026-03-18 03:09:49] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-18 03:11:43] CUSTOMER_REGISTERED | New customer: princess19@gmail.com
+[2026-03-18 03:12:55] LOGIN_FAILED | Wrong password attempt 1/3 for: princess19@gmail.com
+[2026-03-18 03:13:06] LOGIN_SUCCESS | Login: princess19@gmail.com Role: Customer
+[2026-03-18 03:13:09] BACKUP_CODES_GENERATED | User ID 11 generated new backup codes.
+[2026-03-18 03:16:51] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 15:50:24] CUSTOMER_REGISTERED | New customer: jsmith@gmail.com
+[2026-03-18 15:50:43] LOGIN_FAILED | No account found for email: johnsmith@gmail.com
+[2026-03-18 15:50:54] LOGIN_SUCCESS | Login: jsmith@gmail.com Role: Customer
+[2026-03-18 15:51:06] BACKUP_CODES_GENERATED | User ID 12 generated new backup codes.
+[2026-03-18 15:54:10] LOGIN_FAILED | Wrong password attempt 1/3 for: juan.delacruz@email.com
+[2026-03-18 15:54:27] LOGIN_FAILED | Wrong password attempt 2/3 for: juan.delacruz@email.com
+[2026-03-18 15:57:40] CUSTOMER_REGISTERED | New customer: ssmith@gmail.com
+[2026-03-18 15:57:55] LOGIN_SUCCESS | Login: ssmith@gmail.com Role: Customer
+[2026-03-18 15:58:19] BACKUP_CODES_GENERATED | User ID 13 generated new backup codes.
+[2026-03-18 16:00:09] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-18 16:02:33] PASSWORD_CHANGED | Driver user_id 5 changed password.
+[2026-03-18 16:02:59] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-18 16:03:39] LOGIN_BLOCKED | Locked account: juan.delacruz@email.com
+[2026-03-18 16:07:07] LOGIN_SUCCESS | Login: ssmith@gmail.com Role: Customer
+[2026-03-18 16:09:39] LOGIN_SUCCESS | Login: pedro.reyes@driver.com Role: Driver
+[2026-03-18 16:16:20] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 16:31:20] CUSTOMER_REGISTERED | New customer: kguradillo@gmail.com
+[2026-03-18 16:31:43] LOGIN_SUCCESS | Login: kguradillo@gmail.com Role: Customer
+[2026-03-18 16:31:47] BACKUP_CODES_GENERATED | User ID 14 generated new backup codes.
+[2026-03-18 16:34:29] LOGIN_FAILED | Wrong password attempt 1/3 for: pedro.reyes@driver.com
+[2026-03-18 16:34:38] LOGIN_FAILED | Wrong password attempt 2/3 for: pedro.reyes@driver.com
+[2026-03-18 16:34:56] LOGIN_BLOCKED | Locked account: pedro.reyes@driver.com
+[2026-03-18 16:35:14] LOGIN_BLOCKED | Locked account: pedro.reyes@driver.com
+[2026-03-18 16:35:48] LOGIN_FAILED | Wrong password attempt 1/3 for: ana.garcia@driver.com
+[2026-03-18 16:36:22] LOGIN_BLOCKED | Locked account: pedro.reyes@driver.com
+[2026-03-18 16:36:54] LOGIN_SUCCESS | Login: ana.garcia@driver.com Role: Driver
+[2026-03-18 16:36:56] BACKUP_CODES_GENERATED | User ID 6 generated new backup codes.
+[2026-03-18 16:39:27] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-18 16:41:33] DRIVER_REGISTERED | New driver: billie.boy@driver.com | District: Buhangin District
+[2026-03-18 16:42:05] LOGIN_SUCCESS | Login: ssmith@gmail.com Role: Customer
+[2026-03-18 16:43:43] LOGIN_FAILED | Wrong password attempt 1/3 for: billie.boy@driver.com
+[2026-03-18 16:48:01] CUSTOMER_REGISTERED | New customer: sam.smith@gmail.com
+[2026-03-18 16:48:17] LOGIN_SUCCESS | Login: sam.smith@gmail.com Role: Customer
+[2026-03-18 16:48:21] BACKUP_CODES_GENERATED | User ID 16 generated new backup codes.
+[2026-03-18 16:50:27] LOGIN_SUCCESS | Login: ana.garcia@driver.com Role: Driver
+[2026-03-18 16:51:50] PASSWORD_CHANGED | Driver user_id 6 changed password.
+[2026-03-18 16:52:14] LOGIN_SUCCESS | Login: ana.garcia@driver.com Role: Driver
+[2026-03-18 16:52:54] LOGIN_FAILED | Wrong password attempt 1/3 for: ana.garcia@driver.com
+[2026-03-18 16:53:07] LOGIN_FAILED | Wrong password attempt 2/3 for: ana.garcia@driver.com
+[2026-03-18 16:53:23] LOGIN_BLOCKED | Locked account: ana.garcia@driver.com
+[2026-03-18 16:53:47] BACKUP_CODE_USED | User ID 6 used a backup code successfully.
+[2026-03-18 16:53:47] ACCOUNT_UNLOCKED | Unlocked: a***a@driver.com Role: Driver
+[2026-03-18 16:54:58] PASSWORD_CHANGED | Password changed. User ID: 6 Role: Driver
+[2026-03-20 03:08:24] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-20 03:12:22] LOGIN_BLOCKED | Locked account: juan.delacruz@email.com
+[2026-03-20 03:12:35] LOGIN_SUCCESS | Login: maria.santos@email.com Role: Customer
+[2026-03-20 03:29:31] CUSTOMER_REGISTERED | New customer: howard@smith.com
+[2026-03-20 03:29:52] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-20 03:31:29] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-20 03:45:04] LOGIN_FAILED | No account found for email: admin@dagan.com
+[2026-03-20 03:45:23] LOGIN_FAILED | No account found for email: admin@dagan.com
+[2026-03-20 03:45:52] LOGIN_FAILED | No account found for email: admin@dagan.com
+[2026-03-20 03:49:07] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-20 03:50:18] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-20 03:51:58] CUSTOMER_REGISTERED | New customer: howard@smith.com
+[2026-03-20 03:52:17] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-20 03:54:24] DRIVER_REGISTERED | New driver: john.doe@driver.com | District: Buhangin District
+[2026-03-20 03:55:33] LOGIN_SUCCESS | Login: howard@smith.com Role: Customer
+[2026-03-20 03:55:34] BACKUP_CODES_GENERATED | User ID 17 generated new backup codes.
+[2026-03-20 03:58:13] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-20 04:03:14] LOGIN_SUCCESS | Login: john.doe@driver.com Role: Driver
+[2026-03-20 04:03:42] PASSWORD_CHANGED | Password changed. User ID: 18 Role: Driver
+[2026-03-20 04:03:44] BACKUP_CODES_GENERATED | User ID 18 generated new backup codes.
+[2026-03-20 04:04:35] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-20 04:32:47] LOGIN_SUCCESS | Login: admin@dagan.com Role: Admin
+[2026-03-20 04:33:24] DRIVER_REMOVED | Driver removed: john.doe@driver.com | Employee ID: EMP-001

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<AnchorPane fx:id="orderCard_form" prefHeight="160.0" prefWidth="1140.0" styleClass="orderCardForm" stylesheets="@CustomerDesign.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.courierservice.orderCardController">
+   <children>
+      <HBox prefHeight="160.0" prefWidth="1140.0">
+         <children>
+            <VBox prefHeight="160.0" prefWidth="930.0">
+               <children>
+                  <HBox alignment="CENTER_LEFT" prefHeight="40.0" prefWidth="422.0">
+                     <children>
+                        <FontIcon iconLiteral="fas-box" iconColor="#dc2625" iconSize="16" />
+                        <Label text="Order ID:" textFill="#dc2625">
+                           <font>
+                              <Font name="Inter 18pt SemiBold" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label fx:id="order_orderID" layoutX="10.0" layoutY="29.0" text="O202401234-01">
+                           <font>
+                              <Font name="Inter 18pt Regular" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                     <padding>
+                        <Insets left="20.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="30.0" prefWidth="422.0">
+                     <children>
+                        <Label text="From:" textFill="#dc2625">
+                           <font>
+                              <Font name="Inter 18pt SemiBold" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label fx:id="order_customer" layoutX="10.0" layoutY="29.0" prefHeight="20.0" prefWidth="246.0" text="Leon Scott Kennedy">
+                           <font>
+                              <Font name="Inter 18pt Regular" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="7.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label text="To:" textFill="#dc2625">
+                           <font>
+                              <Font name="Inter 18pt SemiBold" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label fx:id="order_recipient" prefHeight="20.0" prefWidth="327.0" text="Jack Baker">
+                           <font>
+                              <Font name="Inter 18pt Regular" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="7.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="20.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="50.0" prefHeight="30.0" prefWidth="422.0">
+                     <children>
+                        <Label layoutX="35.0" layoutY="15.0" prefHeight="20.0" text="Recipient Contact:" textFill="#dc2625">
+                           <font>
+                              <Font name="Inter 18pt SemiBold" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label fx:id="order_recipientContact" layoutX="333.0" layoutY="15.0" prefHeight="20.0" prefWidth="150.0" text="09156119397">
+                           <font>
+                              <Font name="Inter 18pt Regular" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="7.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label layoutX="35.0" layoutY="25.0" text="Recipient Address:" textFill="#dc2625">
+                           <font>
+                              <Font name="Inter 18pt SemiBold" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label fx:id="order_recipientAddress" layoutX="84.0" layoutY="25.0" prefHeight="20.0" prefWidth="448.0" text="Raccoon City, United States of America">
+                           <font>
+                              <Font name="Inter 18pt Regular" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="7.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="20.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="100.0" prefHeight="30.0" prefWidth="422.0">
+                     <children>
+                        <Label layoutX="35.0" layoutY="15.0" text="Package Type:" textFill="#dc2625">
+                           <font>
+                              <Font name="Inter 18pt SemiBold" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label fx:id="order_packageType" layoutX="157.0" layoutY="15.0" prefHeight="20.0" prefWidth="180.0" text="Documents">
+                           <font>
+                              <Font name="Inter 18pt Regular" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="7.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label layoutX="222.0" layoutY="15.0" text="Weight:" textFill="#dc2625">
+                           <font>
+                              <Font name="Inter 18pt SemiBold" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                        </Label>
+                        <Label fx:id="order_weight" layoutX="337.0" layoutY="15.0" prefHeight="20.0" prefWidth="144.0" text="10.0 Kg">
+                           <font>
+                              <Font name="Inter 18pt Regular" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="7.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label text="Total Payment:" textFill="#dc2625">
+                           <font>
+                              <Font name="Inter 18pt SemiBold" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="5.0" />
+                           </HBox.margin>
+                        </Label>
+                        <Label fx:id="order_totalPayment" layoutX="10.0" layoutY="29.0" text="2000.00">
+                           <font>
+                              <Font name="Inter 18pt Regular" size="16.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="7.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="20.0" />
+                     </padding>
+                  </HBox>
+               </children>
+            </VBox>
+            <HBox alignment="CENTER" prefHeight="160.0" prefWidth="210.0">
+               <children>
+                  <Label fx:id="order_status" text="In Transit" textFill="#54845a">
+                     <font>
+                        <Font name="Inter 18pt SemiBold" size="16.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

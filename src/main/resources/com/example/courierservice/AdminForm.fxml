@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.chart.AreaChart?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<StackPane fx:id="admin_form" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="680.0" prefWidth="1200.0" stylesheets="@MainDesign.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.courierservice.AdminController">
+   <children>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" styleClass="round-sides" stylesheets="@MainDesign.css">
+         <children>
+            <BorderPane prefHeight="680.0" prefWidth="1200.0" styleClass="round-sides" stylesheets="@MainDesign.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <top>
+                  <AnchorPane prefHeight="41.0" prefWidth="1200.0" stylesheets="@MainDesign.css" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane prefHeight="39.0" prefWidth="1200.0" stylesheets="@MainDesign.css" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <HBox alignment="CENTER" layoutX="1115.0" prefHeight="39.0" prefWidth="80.0" AnchorPane.rightAnchor="5.0">
+                                 <children>
+                                    <Circle fill="#30ca41" onMouseClicked="#hide" radius="7.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0"><cursor><Cursor fx:constant="HAND" /></cursor></Circle>
+                                    <Circle fill="#fcbd2e" onMouseClicked="#maximize" radius="7.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0"><HBox.margin><Insets left="9.0" right="9.0" /></HBox.margin><cursor><Cursor fx:constant="HAND" /></cursor></Circle>
+                                    <Circle fill="#fa6058" onMouseClicked="#close" radius="7.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0"><cursor><Cursor fx:constant="HAND" /></cursor></Circle>
+                                 </children>
+                              </HBox>
+                              <HBox alignment="CENTER_LEFT" prefHeight="39.0" prefWidth="429.0" AnchorPane.leftAnchor="0.0">
+                                 <children>
+                                    <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true"><HBox.margin><Insets left="10.0" /></HBox.margin><image><Image url="@images/logo2.png" /></image></ImageView>
+                                    <Text fill="#333333" strokeType="OUTSIDE" strokeWidth="0.0" text="Dagan Courier Service Management System"><font><Font name="Inter 18pt SemiBold" size="14.0" /></font><HBox.margin><Insets left="7.0" top="2.0" /></HBox.margin></Text>
+                                 </children>
+                              </HBox>
+                           </children>
+                           <styleClass><String fx:value="white-color-1" /><String fx:value="round-top" /></styleClass>
+                        </AnchorPane>
+                     </children>
+                     <styleClass><String fx:value="round-top" /><String fx:value="white-color-2" /></styleClass>
+                  </AnchorPane>
+               </top>
+               <left>
+                  <AnchorPane prefHeight="638.0" prefWidth="230.0" styleClass="left-nav-form" stylesheets="@MainDesign.css" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane prefHeight="638.0" prefWidth="230.0" styleClass="left-nav-form" stylesheets="@MainDesign.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <VBox alignment="CENTER" prefHeight="60.0" prefWidth="230.0">
+                                 <children><Label text="Admin Center" textFill="#dc2625"><font><Font name="Inter 18pt Bold" size="20.0" /></font></Label></children>
+                              </VBox>
+                              <ScrollPane layoutY="60.0" prefHeight="520.0" prefWidth="230.0" hbarPolicy="NEVER" vbarPolicy="NEVER" styleClass="transparent" stylesheets="@MainDesign.css" style="-fx-background-color: transparent; -fx-background: transparent;" AnchorPane.topAnchor="60.0" AnchorPane.bottomAnchor="55.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+                                 <content>
+                                    <VBox alignment="TOP_CENTER" prefWidth="230.0" spacing="7.0" style="-fx-background-color: transparent;">
+                                       <padding><Insets top="10.0" /></padding>
+                                       <children>
+                                          <Button fx:id="dashboard_btn" mnemonicParsing="false" onAction="#switchForms" prefHeight="40.0" prefWidth="200.0" styleClass="nav-buttons" stylesheets="@MainDesign.css" text=" Dashboard"><graphic><FontIcon iconLiteral="fas-home" iconColor="WHITE" iconSize="14" translateY="-1.0" /></graphic></Button>
+                                          <Button fx:id="viewOrders_btn" mnemonicParsing="false" onAction="#switchForms" prefHeight="40.0" prefWidth="200.0" styleClass="nav-buttons" stylesheets="@MainDesign.css" text=" View Orders"><graphic><FontIcon iconLiteral="fas-shopping-cart" iconColor="WHITE" iconSize="14" translateY="-1.0" /></graphic></Button>
+                                          <Button fx:id="drivers_btn" mnemonicParsing="false" onAction="#switchForms" prefHeight="40.0" prefWidth="200.0" styleClass="nav-buttons" stylesheets="@MainDesign.css" text=" Drivers"><graphic><FontIcon iconLiteral="fas-truck" iconColor="WHITE" iconSize="14" translateY="-1.0" /></graphic></Button>
+                                          <Button fx:id="generateReports_btn" mnemonicParsing="false" onAction="#switchForms" prefHeight="40.0" prefWidth="200.0" styleClass="nav-buttons" stylesheets="@MainDesign.css" text=" Reports"><graphic><FontIcon iconLiteral="fas-chart-bar" iconColor="WHITE" iconSize="14" translateY="-1.0" /></graphic></Button>
+                                          <Button fx:id="users_btn" mnemonicParsing="false" onAction="#switchForms" prefHeight="40.0" prefWidth="200.0" styleClass="nav-buttons" stylesheets="@MainDesign.css" text=" Users"><graphic><FontIcon iconLiteral="fas-users" iconColor="WHITE" iconSize="14" translateY="-1.0" /></graphic></Button>
+                                          <Button fx:id="accountMgmt_btn" mnemonicParsing="false" onAction="#switchForms" prefHeight="40.0" prefWidth="200.0" styleClass="nav-buttons" stylesheets="@MainDesign.css" text=" Logs"><graphic><FontIcon iconLiteral="fas-user-lock" iconColor="WHITE" iconSize="14" translateY="-1.0" /></graphic></Button>
+                                          <Button fx:id="profileSettings_btn" mnemonicParsing="false" onAction="#switchForms" prefHeight="40.0" prefWidth="200.0" styleClass="nav-buttons" stylesheets="@MainDesign.css" text=" Profile Settings"><graphic><FontIcon iconLiteral="fas-user-cog" iconColor="WHITE" iconSize="14" translateY="-1.0" /></graphic></Button>
+                                       </children>
+                                    </VBox>
+                                 </content>
+                              </ScrollPane>
+                              <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="230.0" AnchorPane.bottomAnchor="5.0" AnchorPane.leftAnchor="0.0">
+                                 <children>
+                                    <Button fx:id="logout_btn" mnemonicParsing="false" onAction="#logout" prefHeight="35.0" prefWidth="110.0" styleClass="logout-btn" stylesheets="@MainDesign.css" text=" Logout"><HBox.margin><Insets left="15.0" /></HBox.margin><graphic><FontIcon iconLiteral="fas-sign-out-alt" iconColor="WHITE" iconSize="16" /></graphic></Button>
+                                 </children>
+                              </HBox>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </left>
+               <center>
+                  <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane prefHeight="638.4" prefWidth="969.6" style="-fx-background-radius: 0px 0px 5px 0px;" styleClass="white-color-3" stylesheets="@MainDesign.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane layoutX="30.0" layoutY="30.0" prefHeight="50.0" prefWidth="908.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="30.0">
+                                 <children>
+                                    <VBox prefHeight="50.0" prefWidth="293.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                       <children><Label fx:id="header_label" text="Dashboard" textFill="#333333"><font><Font name="Inter 18pt Bold" size="25.0" /></font></Label></children>
+                                    </VBox>
+                                 </children>
+                              </AnchorPane>
+
+                              <!-- Dashboard -->
+                              <AnchorPane fx:id="dashboard_form" layoutX="20.0" layoutY="80.0" prefHeight="532.0" prefWidth="920.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="80.0">
+                                 <children>
+                                    <ScrollPane layoutX="10.0" layoutY="10.0" prefHeight="150.0" prefWidth="910.0" styleClass="transparent" stylesheets="@MainDesign.css" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+                                      <content>
+                                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="132.0" prefWidth="1220.0" stylesheets="@MainDesign.css">
+                                             <children>
+                                                <VBox alignment="TOP_CENTER" prefHeight="132.0" prefWidth="230.0" stylesheets="@MainDesign.css"><styleClass><String fx:value="color-1" /><String fx:value="round-sides" /></styleClass><children><Label text="Daily Revenue" textFill="WHITE"><font><Font name="Inter 18pt SemiBold" size="16.0" /></font><VBox.margin><Insets top="25.0" /></VBox.margin></Label><Label fx:id="dashboard_dailyRevenue" text="0" textFill="WHITE"><font><Font name="Jellee Roman" size="28.0" /></font><VBox.margin><Insets top="20.0" /></VBox.margin></Label></children></VBox>
+                                                <VBox alignment="TOP_CENTER" layoutX="252.0" prefHeight="132.0" prefWidth="230.0" stylesheets="@MainDesign.css"><styleClass><String fx:value="color-2" /><String fx:value="round-sides" /></styleClass><children><Label text="Pending Deliveries" textFill="WHITE"><font><Font name="Inter 18pt SemiBold" size="16.0" /></font><VBox.margin><Insets top="25.0" /></VBox.margin></Label><Label fx:id="dashboard_pendingDeliveries" text="0" textFill="WHITE"><font><Font name="Jellee Roman" size="28.0" /></font><VBox.margin><Insets top="20.0" /></VBox.margin></Label></children></VBox>
+                                                <VBox alignment="TOP_CENTER" layoutX="504.0" prefHeight="132.0" prefWidth="230.0" stylesheets="@MainDesign.css"><styleClass><String fx:value="color-3" /><String fx:value="round-sides" /></styleClass><children><Label text="Total Deliveries" textFill="WHITE"><font><Font name="Inter 18pt SemiBold" size="16.0" /></font><VBox.margin><Insets top="25.0" /></VBox.margin></Label><Label fx:id="dashboard_totalDeliveries" text="0" textFill="WHITE"><font><Font name="Jellee Roman" size="28.0" /></font><VBox.margin><Insets top="20.0" /></VBox.margin></Label></children></VBox>
+                                                <VBox alignment="TOP_CENTER" layoutX="756.0" prefHeight="132.0" prefWidth="230.0" stylesheets="@MainDesign.css"><styleClass><String fx:value="color-4" /><String fx:value="round-sides" /></styleClass><children><Label text="Available Driver" textFill="WHITE"><font><Font name="Inter 18pt SemiBold" size="16.0" /></font><VBox.margin><Insets top="25.0" /></VBox.margin></Label><Label fx:id="dashboard_availableDriver" text="0" textFill="WHITE"><font><Font name="Jellee Roman" size="28.0" /></font><VBox.margin><Insets top="20.0" /></VBox.margin></Label></children></VBox>
+                                                <VBox alignment="TOP_CENTER" layoutX="1007.0" prefHeight="132.0" prefWidth="230.0" stylesheets="@MainDesign.css"><styleClass><String fx:value="color-5" /><String fx:value="round-sides" /></styleClass><children><Label text="Deliveries Completed" textFill="WHITE"><font><Font name="Inter 18pt SemiBold" size="16.0" /></font><VBox.margin><Insets top="25.0" /></VBox.margin></Label><Label fx:id="dashboard_deliveriesCompleted" text="0" textFill="WHITE"><font><Font name="Jellee Roman" size="28.0" /></font><VBox.margin><Insets top="20.0" /></VBox.margin></Label></children></VBox>
+                                             </children>
+                                          </AnchorPane>
+                                      </content>
+                                    </ScrollPane>
+                                    <HBox alignment="CENTER" layoutY="170.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="170.0">
+                                       <children>
+                                          <VBox alignment="TOP_CENTER" styleClass="chart-vbox" stylesheets="@MainDesign.css" HBox.hgrow="ALWAYS"><children><Label text="Orders Chart" textFill="#333333"><font><Font name="Inter 18pt SemiBold" size="16.0" /></font><VBox.margin><Insets top="20.0" /></VBox.margin></Label><BarChart fx:id="dashboard_ordersChart" VBox.vgrow="ALWAYS"><xAxis><CategoryAxis side="BOTTOM" /></xAxis><yAxis><NumberAxis side="LEFT" /></yAxis><VBox.margin><Insets left="10.0" right="10.0" top="10.0" /></VBox.margin></BarChart></children></VBox>
+                                          <VBox alignment="TOP_CENTER" styleClass="chart-vbox" stylesheets="@MainDesign.css" HBox.hgrow="ALWAYS"><HBox.margin><Insets left="20.0" /></HBox.margin><children><Label text="Revenue Chart" textFill="#333333"><font><Font name="Inter 18pt SemiBold" size="16.0" /></font><VBox.margin><Insets top="20.0" /></VBox.margin></Label><AreaChart fx:id="dashboard_revenueChart" VBox.vgrow="ALWAYS"><xAxis><CategoryAxis side="BOTTOM" /></xAxis><yAxis><NumberAxis side="LEFT" /></yAxis><VBox.margin><Insets left="10.0" right="10.0" top="10.0" /></VBox.margin></AreaChart></children></VBox>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </AnchorPane>
+
+                              <!-- View Orders -->
+                              <AnchorPane fx:id="viewOrders_form" layoutX="20.0" layoutY="80.0" prefHeight="532.0" prefWidth="920.0" visible="false" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="80.0">
+                                 <children>
+                                    <TableView fx:id="viewOrders_tableView" layoutX="10.0" layoutY="70.0" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="70.0">
+                                       <columns>
+                                          <TableColumn fx:id="viewOrders_col_orderID" maxWidth="130.0" minWidth="130.0" prefWidth="130.0" resizable="false" text="Order ID" />
+                                          <TableColumn fx:id="viewOrders_col_senderName" maxWidth="230.0" minWidth="150.0" prefWidth="150.0" text="Sender Name" />
+                                          <TableColumn fx:id="viewOrders_col_recipientName" maxWidth="230.0" minWidth="150.0" prefWidth="150.0" text="Recipient Name" />
+                                          <TableColumn fx:id="viewOrders_col_recipientAddress" maxWidth="400.0" minWidth="180.0" prefWidth="180.0" text="Recipient Address" />
+                                          <TableColumn fx:id="viewOrders_col_contactNo" maxWidth="160.0" minWidth="160.0" prefWidth="160.0" resizable="false" text="Recipient Contact No." />
+                                          <TableColumn fx:id="viewOrders_col_pickupDate" maxWidth="160.0" minWidth="160.0" prefWidth="160.0" resizable="false" text="Pick-up Date" />
+                                          <TableColumn fx:id="viewOrders_col_method" maxWidth="150.0" minWidth="150.0" prefWidth="150.0" resizable="false" text="Method" />
+                                          <TableColumn fx:id="viewOrders_col_packageType" maxWidth="150.0" minWidth="150.0" prefWidth="150.0" resizable="false" text="Package Type" />
+                                          <TableColumn fx:id="viewOrders_col_total" maxWidth="100.0" minWidth="100.0" prefWidth="100.0" resizable="false" text="Total" />
+                                          <TableColumn fx:id="viewOrders_col_weight" maxWidth="100.0" minWidth="100.0" prefWidth="100.0" resizable="false" text="Weight" />
+                                          <TableColumn fx:id="viewOrders_col_status" maxWidth="170.0" minWidth="170.0" prefWidth="170.0" resizable="false" text="Status" />
+                                          <TableColumn fx:id="viewOrders_col_driver" maxWidth="230.0" minWidth="150.0" prefWidth="150.0" text="Driver" />
+                                          <TableColumn fx:id="viewOrders_col_district" maxWidth="160.0" minWidth="160.0" prefWidth="160.0" resizable="false" text="District" />
+                                          <TableColumn fx:id="viewOrders_col_dateAdded" maxWidth="130.0" minWidth="130.0" prefWidth="130.0" resizable="false" text="Date Added" />
+                                          <TableColumn fx:id="viewOrders_col_action" maxWidth="200.0" minWidth="200.0" prefWidth="200.0" resizable="false" text="Action" />
+                                       </columns>
+                                    </TableView>
+                                    <TextField fx:id="viewOrders_search" layoutX="10.0" layoutY="20.0" prefHeight="35.0" prefWidth="300.0" promptText="Search" styleClass="searchBar" stylesheets="@MainDesign.css" AnchorPane.leftAnchor="10.0" />
+                                    <FontIcon iconLiteral="fas-search" iconColor="#1e293b" iconSize="14" layoutX="20.0" layoutY="41.0" />
+                                    <Button mnemonicParsing="false" onAction="#autoAssignDrivers" prefHeight="35.0" prefWidth="180.0" styleClass="addDriver-btn" stylesheets="@MainDesign.css" text="Auto Assign Orders" AnchorPane.rightAnchor="13.6" AnchorPane.topAnchor="20.0" />
+                                 </children>
+                              </AnchorPane>
+
+                              <!-- Drivers — action column added for Remove button -->
+                              <AnchorPane fx:id="drivers_form" layoutX="20.0" layoutY="80.0" prefHeight="532.0" prefWidth="920.0" visible="false" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="80.0">
+                                 <children>
+                                    <TableView fx:id="drivers_tableView" layoutX="10.0" layoutY="70.0" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="70.0">
+                                       <columns>
+                                          <TableColumn fx:id="drivers_col_employeeID" maxWidth="150.0" minWidth="110.0" prefWidth="110.0" text="Employee ID" />
+                                          <TableColumn fx:id="drivers_col_fullName" maxWidth="200.0" minWidth="160.0" prefWidth="160.0" text="Full Name" />
+                                          <TableColumn fx:id="drivers_col_gender" maxWidth="90.0" minWidth="90.0" prefWidth="90.0" resizable="false" text="Gender" />
+                                          <TableColumn fx:id="drivers_col_address" maxWidth="300.0" minWidth="180.0" prefWidth="180.0" text="Address" />
+                                          <TableColumn fx:id="drivers_col_contactNo" maxWidth="120.0" minWidth="120.0" prefWidth="120.0" resizable="false" text="Contact No." />
+                                          <TableColumn fx:id="drivers_col_email" maxWidth="200.0" minWidth="140.0" prefWidth="140.0" text="Email" />
+                                          <TableColumn fx:id="drivers_col_licenseNo" maxWidth="160.0" minWidth="120.0" prefWidth="120.0" text="Lic. No." />
+                                          <TableColumn fx:id="drivers_col_licenseExpDate" maxWidth="180.0" minWidth="120.0" prefWidth="120.0" text="Lic. Exp. Date" />
+                                          <TableColumn fx:id="drivers_col_vehicleRegistration" maxWidth="130.0" minWidth="130.0" prefWidth="130.0" resizable="false" text="Vehicle Reg." />
+                                          <TableColumn fx:id="drivers_col_district" maxWidth="180.0" minWidth="150.0" prefWidth="150.0" text="District" />
+                                          <TableColumn fx:id="drivers_col_status" maxWidth="160.0" minWidth="120.0" prefWidth="120.0" text="Status" />
+                                          <TableColumn fx:id="drivers_col_hireDate" maxWidth="180.0" minWidth="120.0" prefWidth="120.0" text="Hire Date" />
+                                          <!-- NEW: Action column for Remove Driver -->
+                                          <TableColumn fx:id="drivers_col_action" maxWidth="120.0" minWidth="120.0" prefWidth="120.0" resizable="false" text="Action" />
+                                       </columns>
+                                    </TableView>
+                                    <TextField fx:id="drivers_search" layoutX="10.0" layoutY="20.0" prefHeight="35.0" prefWidth="300.0" promptText="Search" styleClass="searchBar" stylesheets="@MainDesign.css" AnchorPane.leftAnchor="10.0" />
+                                    <FontIcon iconLiteral="fas-search" iconColor="#1e293b" iconSize="14" layoutX="20.0" layoutY="41.0" />
+                                    <Button mnemonicParsing="false" onAction="#addDriverBtn" prefHeight="35.0" prefWidth="140.0" styleClass="addDriver-btn" stylesheets="@MainDesign.css" text="Add Driver" AnchorPane.rightAnchor="11.6" AnchorPane.topAnchor="25.0" />
+                                 </children>
+                              </AnchorPane>
+
+                              <!-- Reports -->
+                              <AnchorPane fx:id="generateReports_form" layoutX="20.0" layoutY="80.0" prefHeight="532.0" prefWidth="920.0" visible="false" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="80.0">
+                                 <children>
+                                    <AreaChart fx:id="reports_monthlyRevenue" layoutX="440.0" prefHeight="250.0" prefWidth="470.0" title="Monthly Revenue" titleSide="BOTTOM" AnchorPane.leftAnchor="440.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="0.0"><xAxis><CategoryAxis side="BOTTOM" /></xAxis><yAxis><NumberAxis side="LEFT" /></yAxis></AreaChart>
+                                    <AreaChart fx:id="reports_monthlyOrders" layoutX="440.0" layoutY="260.0" prefHeight="250.0" prefWidth="470.0" title="Monthly Orders" titleSide="BOTTOM" AnchorPane.bottomAnchor="28.0" AnchorPane.leftAnchor="439.2" AnchorPane.rightAnchor="20.0"><xAxis><CategoryAxis side="BOTTOM" /></xAxis><yAxis><NumberAxis side="LEFT" /></yAxis></AreaChart>
+                                 </children>
+                              </AnchorPane>
+
+                              <!-- Users -->
+                              <AnchorPane fx:id="users_form" layoutX="20.0" layoutY="80.0" prefHeight="532.0" prefWidth="920.0" visible="false" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="80.0">
+                                 <children>
+                                    <TableView fx:id="users_tableView" layoutX="10.0" layoutY="70.0" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="70.0">
+                                      <columns>
+                                          <TableColumn fx:id="users_col_fullName" maxWidth="250.0" minWidth="200.0" prefWidth="200.0" text="Full Name" />
+                                          <TableColumn fx:id="users_col_gender" maxWidth="150.0" minWidth="120.0" prefWidth="120.0" text="Gender" />
+                                          <TableColumn fx:id="users_col_address" maxWidth="400.0" minWidth="300.0" prefWidth="300.0" text="Address" />
+                                          <TableColumn fx:id="users_col_contactNo" maxWidth="180.0" minWidth="150.0" prefWidth="150.0" text="Contact No." />
+                                          <TableColumn fx:id="users_col_district" maxWidth="180.0" minWidth="150.0" prefWidth="150.0" text="District" />
+                                          <TableColumn fx:id="users_col_emailAdd" maxWidth="200.0" minWidth="200.0" prefWidth="200.0" resizable="false" text="Email Address" />
+                                          <TableColumn fx:id="users_col_role" maxWidth="130.0" minWidth="130.0" prefWidth="130.0" resizable="false" text="Role" />
+                                          <TableColumn fx:id="users_col_dateCreated" maxWidth="150.0" minWidth="150.0" prefWidth="150.0" resizable="false" text="Date Created" />
+                                      </columns>
+                                    </TableView>
+                                    <TextField fx:id="users_search" layoutX="10.0" layoutY="20.0" prefHeight="35.0" prefWidth="300.0" promptText="Search" styleClass="searchBar" stylesheets="@MainDesign.css" AnchorPane.leftAnchor="10.0" />
+                                    <FontIcon iconLiteral="fas-search" iconColor="#1e293b" iconSize="14" layoutX="20.0" layoutY="41.0" />
+                                 </children>
+                              </AnchorPane>
+
+                              <!-- Logs (Account Management) -->
+                              <AnchorPane fx:id="accountMgmt_form" layoutX="20.0" layoutY="80.0" prefHeight="532.0" prefWidth="920.0" visible="false" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="80.0">
+                                 <children>
+                                    <Label text="Locked accounts are listed below. Admin password is required to unlock or reset codes." layoutX="10.0" layoutY="22.0" textFill="#666666"><font><Font name="Inter 18pt Regular" size="12.0" /></font></Label>
+                                    <Button mnemonicParsing="false" onAction="#refreshLockedAccounts" prefHeight="35.0" prefWidth="130.0" styleClass="addDriver-btn" stylesheets="@MainDesign.css" text=" Refresh" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="12.0"><graphic><FontIcon iconLiteral="fas-sync" iconColor="WHITE" iconSize="13" /></graphic></Button>
+                                    <TableView fx:id="accountMgmt_tableView" layoutX="10.0" layoutY="55.0" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="55.0">
+                                       <columns>
+                                          <TableColumn fx:id="accountMgmt_col_fullName" minWidth="160.0" prefWidth="160.0" text="Full Name" />
+                                          <TableColumn fx:id="accountMgmt_col_email" minWidth="190.0" prefWidth="190.0" text="Email" />
+                                          <TableColumn fx:id="accountMgmt_col_role" minWidth="90.0" prefWidth="90.0" text="Role" />
+                                          <TableColumn fx:id="accountMgmt_col_failedAttempts" minWidth="120.0" prefWidth="120.0" text="Failed Attempts" />
+                                          <TableColumn fx:id="accountMgmt_col_lastFailed" minWidth="160.0" prefWidth="160.0" text="Last Failed" />
+                                          <TableColumn fx:id="accountMgmt_col_codesLeft" minWidth="100.0" prefWidth="100.0" text="Codes Left" />
+                                          <TableColumn fx:id="accountMgmt_col_action" minWidth="240.0" prefWidth="240.0" text="Actions (requires admin password)" />
+                                       </columns>
+                                    </TableView>
+                                 </children>
+                              </AnchorPane>
+
+                              <!-- Profile Settings -->
+                              <AnchorPane fx:id="profileSettings_form" layoutX="20.0" layoutY="80.0" prefHeight="532.0" prefWidth="920.0" visible="false" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="80.0">
+                                 <children>
+                                    <ScrollPane layoutX="10.0" layoutY="10.0" prefHeight="512.0" prefWidth="900.0" styleClass="transparent" stylesheets="@MainDesign.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+                                       <content>
+                                          <VBox prefWidth="860.0" spacing="0.0">
+                                             <padding><Insets bottom="20.0" /></padding>
+                                             <children>
+                                                <Label text="Full Name"><font><Font name="Inter 18pt SemiBold" size="17.0" /></font></Label>
+                                                <Label fx:id="profileSettings_fullName" prefHeight="35.0" prefWidth="600.0" styleClass="field" stylesheets="@MainDesign.css"><VBox.margin><Insets top="2.0" /></VBox.margin></Label>
+                                                <Label text="Address"><font><Font name="Inter 18pt SemiBold" size="17.0" /></font><VBox.margin><Insets top="10.0" /></VBox.margin></Label>
+                                                <Label fx:id="profileSettings_address" prefHeight="35.0" prefWidth="600.0" styleClass="field" stylesheets="@MainDesign.css"><VBox.margin><Insets top="2.0" /></VBox.margin></Label>
+                                                <Label text="Account Information" textFill="#dc2625"><font><Font name="Inter 18pt Bold" size="15.0" /></font><VBox.margin><Insets top="20.0" /></VBox.margin></Label>
+                                                <Label text="Email"><font><Font name="Inter 18pt SemiBold" size="17.0" /></font><VBox.margin><Insets top="5.0" /></VBox.margin></Label>
+                                                <TextField fx:id="profileSettings_email" prefHeight="35.0" prefWidth="600.0" styleClass="field" stylesheets="@MainDesign.css"><VBox.margin><Insets top="2.0" /></VBox.margin></TextField>
+                                                <Label fx:id="profileSettings_emailStatus" prefHeight="18.0" prefWidth="600.0" text=""><font><Font name="Inter 18pt" size="12.0" /></font><VBox.margin><Insets top="2.0" /></VBox.margin></Label>
+                                                <Button mnemonicParsing="false" onAction="#saveEmail" prefHeight="40.0" prefWidth="200.0" styleClass="confirm-btn" stylesheets="@MainDesign.css" text="Save Email"><VBox.margin><Insets top="8.0" /></VBox.margin></Button>
+                                                <Label text="Change Password" textFill="#dc2625"><font><Font name="Inter 18pt Bold" size="15.0" /></font><VBox.margin><Insets top="20.0" /></VBox.margin></Label>
+                                                <Label text="New Password"><font><Font name="Inter 18pt SemiBold" size="17.0" /></font><VBox.margin><Insets top="5.0" /></VBox.margin></Label>
+                                                <PasswordField fx:id="profileSettings_newPassword" prefHeight="35.0" prefWidth="600.0" promptText="Enter new password" styleClass="field" stylesheets="@MainDesign.css"><VBox.margin><Insets top="2.0" /></VBox.margin></PasswordField>
+                                                <Label text="Confirm New Password"><font><Font name="Inter 18pt SemiBold" size="17.0" /></font><VBox.margin><Insets top="10.0" /></VBox.margin></Label>
+                                                <PasswordField fx:id="profileSettings_confirmPassword" prefHeight="35.0" prefWidth="600.0" promptText="Confirm new password" styleClass="field" stylesheets="@MainDesign.css"><VBox.margin><Insets top="2.0" /></VBox.margin></PasswordField>
+                                                <Button mnemonicParsing="false" onAction="#changePassword" prefHeight="40.0" prefWidth="200.0" styleClass="confirm-btn" stylesheets="@MainDesign.css" text="Change Password"><VBox.margin><Insets top="10.0" /></VBox.margin></Button>
+                                             </children>
+                                          </VBox>
+                                       </content>
+                                    </ScrollPane>
+                                 </children>
+                              </AnchorPane>
+
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </center>
+            </BorderPane>
+         </children>
+      </AnchorPane>
+   </children>
+   <styleClass><String fx:value="round-sides" /><String fx:value="white-color-1" /></styleClass>
+</StackPane>

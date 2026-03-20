@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<AnchorPane fx:id="pickupOrderCard_form"
+            prefWidth="910.0"
+            styleClass="orderCardForm"
+            stylesheets="@CustomerDesign.css"
+            xmlns="http://javafx.com/javafx/22"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.courierservice.pickupOrderCardController">
+   <children>
+      <VBox prefWidth="910.0"
+            AnchorPane.topAnchor="0" AnchorPane.leftAnchor="0"
+            AnchorPane.rightAnchor="0" AnchorPane.bottomAnchor="0">
+         <children>
+
+            <!-- ── Red top accent bar ── -->
+            <AnchorPane prefHeight="4.0" prefWidth="910.0" styleClass="card-accent-pending"/>
+
+            <!-- ── Header band ── -->
+            <HBox prefWidth="910.0" alignment="CENTER_LEFT" spacing="12"
+                  styleClass="driver-card-header-band">
+               <padding><Insets top="12" bottom="12" left="18" right="18"/></padding>
+               <children>
+                  <AnchorPane prefWidth="34" prefHeight="34" minWidth="34" minHeight="34"
+                              styleClass="driver-card-header-icon">
+                     <children>
+                        <FontIcon iconLiteral="fas-truck" iconColor="#DC2625" iconSize="15"
+                                  AnchorPane.topAnchor="9" AnchorPane.leftAnchor="8"/>
+                     </children>
+                  </AnchorPane>
+                  <Label text="Order ID:" styleClass="driver-card-header-lbl">
+                     <font><Font name="Inter 18pt Bold" size="12.0"/></font>
+                  </Label>
+                  <Label fx:id="pickupOrder_orderID" text="—" styleClass="driver-card-header-val">
+                     <font><Font name="Inter 18pt Bold" size="14.0"/></font>
+                  </Label>
+                  <HBox alignment="CENTER" spacing="5" styleClass="driver-badge-neutral">
+                     <padding><Insets top="3" bottom="3" left="10" right="10"/></padding>
+                     <HBox.margin><Insets left="6"/></HBox.margin>
+                     <children>
+                        <AnchorPane prefWidth="6" prefHeight="6" minWidth="6" minHeight="6"
+                                    styleClass="driver-badge-dot-red"/>
+                        <Label text="Awaiting Pickup" styleClass="driver-badge-text">
+                           <font><Font name="Inter 18pt Bold" size="11.0"/></font>
+                        </Label>
+                     </children>
+                  </HBox>
+               </children>
+            </HBox>
+
+            <!-- ── Body row ── -->
+            <HBox prefWidth="910.0" alignment="CENTER_LEFT">
+               <padding><Insets top="16" bottom="16" left="18" right="18"/></padding>
+               <children>
+
+                  <!-- 2-column info grid -->
+                  <GridPane HBox.hgrow="ALWAYS" hgap="0" vgap="6">
+                     <columnConstraints>
+                        <ColumnConstraints hgrow="ALWAYS" percentWidth="50"/>
+                        <ColumnConstraints hgrow="ALWAYS" percentWidth="50"/>
+                     </columnConstraints>
+                     <children>
+
+                        <!-- ── SENDER column — RED ── -->
+                        <VBox spacing="8" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                           <VBox.margin><Insets right="16"/></VBox.margin>
+                           <children>
+                              <!-- Section header -->
+                              <HBox alignment="CENTER_LEFT" spacing="7"
+                                    styleClass="driver-section-header-red">
+                                 <padding><Insets top="6" bottom="6" left="10" right="10"/></padding>
+                                 <children>
+                                    <FontIcon iconLiteral="fas-user" iconColor="#DC2625" iconSize="13"/>
+                                    <Label text="Sender" styleClass="driver-section-title-red">
+                                       <font><Font name="Inter 18pt Bold" size="13.0"/></font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                              <!-- Name -->
+                              <HBox alignment="CENTER_LEFT" spacing="8">
+                                 <padding><Insets left="4"/></padding>
+                                 <children>
+                                    <FontIcon iconLiteral="fas-user" iconColor="#DC2625" iconSize="13"/>
+                                    <Label text="Name" styleClass="driver-info-lbl-red">
+                                       <font><Font name="Inter 18pt SemiBold" size="13.0"/></font>
+                                       <HBox.margin><Insets left="2"/></HBox.margin>
+                                    </Label>
+                                    <Label fx:id="pickupOrder_senderName" text="—"
+                                           styleClass="driver-info-val" prefWidth="200">
+                                       <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                              <!-- Contact -->
+                              <HBox alignment="CENTER_LEFT" spacing="8">
+                                 <padding><Insets left="4"/></padding>
+                                 <children>
+                                    <FontIcon iconLiteral="fas-phone" iconColor="#DC2625" iconSize="13"/>
+                                    <Label text="Contact" styleClass="driver-info-lbl-red">
+                                       <font><Font name="Inter 18pt SemiBold" size="13.0"/></font>
+                                       <HBox.margin><Insets left="2"/></HBox.margin>
+                                    </Label>
+                                    <Label fx:id="pickupOrder_senderContact" text="—"
+                                           styleClass="driver-info-val" prefWidth="200">
+                                       <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                              <!-- Pickup address -->
+                              <HBox alignment="CENTER_LEFT" spacing="8">
+                                 <padding><Insets left="4"/></padding>
+                                 <children>
+                                    <FontIcon iconLiteral="fas-map-marker-alt" iconColor="#DC2625" iconSize="13"/>
+                                    <Label text="Pickup" styleClass="driver-info-lbl-red">
+                                       <font><Font name="Inter 18pt SemiBold" size="13.0"/></font>
+                                       <HBox.margin><Insets left="2"/></HBox.margin>
+                                    </Label>
+                                    <Label fx:id="pickupOrder_senderAddress" text="—"
+                                           styleClass="driver-info-val" prefWidth="200" wrapText="true">
+                                       <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+
+                        <!-- ── RECIPIENT column — GREEN ── -->
+                        <VBox spacing="8" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                           <VBox.margin><Insets left="16"/></VBox.margin>
+                           <children>
+                              <!-- Section header -->
+                              <HBox alignment="CENTER_LEFT" spacing="7"
+                                    styleClass="driver-section-header-green">
+                                 <padding><Insets top="6" bottom="6" left="10" right="10"/></padding>
+                                 <children>
+                                    <FontIcon iconLiteral="fas-map-marker-alt" iconColor="#15803d" iconSize="13"/>
+                                    <Label text="Recipient" styleClass="driver-section-title-green">
+                                       <font><Font name="Inter 18pt Bold" size="13.0"/></font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                              <!-- Name -->
+                              <HBox alignment="CENTER_LEFT" spacing="8">
+                                 <padding><Insets left="4"/></padding>
+                                 <children>
+                                    <FontIcon iconLiteral="fas-user" iconColor="#15803d" iconSize="13"/>
+                                    <Label text="Name" styleClass="driver-info-lbl-green">
+                                       <font><Font name="Inter 18pt SemiBold" size="13.0"/></font>
+                                       <HBox.margin><Insets left="2"/></HBox.margin>
+                                    </Label>
+                                    <Label fx:id="pickupOrder_recipientName" text="—"
+                                           styleClass="driver-info-val" prefWidth="200">
+                                       <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                              <!-- Contact -->
+                              <HBox alignment="CENTER_LEFT" spacing="8">
+                                 <padding><Insets left="4"/></padding>
+                                 <children>
+                                    <FontIcon iconLiteral="fas-phone" iconColor="#15803d" iconSize="13"/>
+                                    <Label text="Contact" styleClass="driver-info-lbl-green">
+                                       <font><Font name="Inter 18pt SemiBold" size="13.0"/></font>
+                                       <HBox.margin><Insets left="2"/></HBox.margin>
+                                    </Label>
+                                    <Label fx:id="pickupOrder_recipientContact" text="—"
+                                           styleClass="driver-info-val" prefWidth="200">
+                                       <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                              <!-- Deliver to -->
+                              <HBox alignment="CENTER_LEFT" spacing="8">
+                                 <padding><Insets left="4"/></padding>
+                                 <children>
+                                    <FontIcon iconLiteral="fas-home" iconColor="#15803d" iconSize="13"/>
+                                    <Label text="Deliver To" styleClass="driver-info-lbl-green">
+                                       <font><Font name="Inter 18pt SemiBold" size="13.0"/></font>
+                                       <HBox.margin><Insets left="2"/></HBox.margin>
+                                    </Label>
+                                    <Label fx:id="pickupOrder_recipientAddress" text="—"
+                                           styleClass="driver-info-val" prefWidth="200" wrapText="true">
+                                       <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+
+                     </children>
+                  </GridPane>
+
+                  <!-- Action button -->
+                  <VBox alignment="CENTER" prefWidth="170" minWidth="170">
+                     <HBox.margin><Insets left="18"/></HBox.margin>
+                     <children>
+                        <Button fx:id="confirm_btn"
+                                mnemonicParsing="false"
+                                onAction="#confirmPickup"
+                                prefHeight="44.0" prefWidth="162.0"
+                                styleClass="confirm-btn"
+                                stylesheets="@MainDesign.css"
+                                text=" Confirm Pickup">
+                           <graphic>
+                              <FontIcon iconLiteral="fas-check" iconColor="WHITE" iconSize="13"/>
+                           </graphic>
+                        </Button>
+                     </children>
+                  </VBox>
+
+               </children>
+            </HBox>
+
+            <!-- ── Chips row ── -->
+            <HBox alignment="CENTER_LEFT" spacing="8" prefWidth="910.0"
+                  styleClass="driver-chips-row">
+               <padding><Insets top="10" bottom="10" left="18" right="18"/></padding>
+               <children>
+                  <HBox styleClass="driver-chip" alignment="CENTER_LEFT" spacing="6">
+                     <padding><Insets top="4" bottom="4" left="10" right="10"/></padding>
+                     <children>
+                        <Label text="TYPE" styleClass="driver-chip-lbl">
+                           <font><Font name="Inter 18pt Bold" size="10.0"/></font>
+                        </Label>
+                        <Label fx:id="pickupOrder_packageType" text="—" styleClass="driver-chip-val">
+                           <font><Font name="Inter 18pt SemiBold" size="12.0"/></font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox styleClass="driver-chip" alignment="CENTER_LEFT" spacing="6">
+                     <padding><Insets top="4" bottom="4" left="10" right="10"/></padding>
+                     <children>
+                        <Label text="WEIGHT" styleClass="driver-chip-lbl">
+                           <font><Font name="Inter 18pt Bold" size="10.0"/></font>
+                        </Label>
+                        <Label fx:id="pickupOrder_weight" text="—" styleClass="driver-chip-val">
+                           <font><Font name="Inter 18pt SemiBold" size="12.0"/></font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox styleClass="driver-chip" alignment="CENTER_LEFT" spacing="6">
+                     <padding><Insets top="4" bottom="4" left="10" right="10"/></padding>
+                     <children>
+                        <Label text="METHOD" styleClass="driver-chip-lbl">
+                           <font><Font name="Inter 18pt Bold" size="10.0"/></font>
+                        </Label>
+                        <Label fx:id="pickupOrder_method" text="—" styleClass="driver-chip-val">
+                           <font><Font name="Inter 18pt SemiBold" size="12.0"/></font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <HBox fx:id="pickupOrder_dateChip" styleClass="driver-chip"
+                        alignment="CENTER_LEFT" spacing="6"
+                        visible="false" managed="false">
+                     <padding><Insets top="4" bottom="4" left="10" right="10"/></padding>
+                     <children>
+                        <FontIcon iconLiteral="fas-calendar-alt" iconColor="#6b7280" iconSize="11"/>
+                        <Label fx:id="pickupOrder_pickupDate" text="—" styleClass="driver-chip-val">
+                           <font><Font name="Inter 18pt SemiBold" size="12.0"/></font>
+                           <HBox.margin><Insets left="2"/></HBox.margin>
+                        </Label>
+                     </children>
+                  </HBox>
+               </children>
+            </HBox>
+
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

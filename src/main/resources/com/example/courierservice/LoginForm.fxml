@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<StackPane fx:id="mainLogin_form" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="620.0" prefWidth="840.0" styleClass="transparent" stylesheets="@loginDesign.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.courierservice.LoginController">
+   <children>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0">
+         <children>
+
+            <!-- ── Left: Login Form ── -->
+            <VBox fx:id="login_page" alignment="CENTER_LEFT" prefHeight="620.0" prefWidth="420.0" styleClass="left-form" stylesheets="@loginDesign.css">
+               <children>
+                  <Label text="Login Account" textFill="CRIMSON">
+                     <font><Font name="Inter 18pt Bold" size="28.0"/></font>
+                  </Label>
+                  <HBox alignment="CENTER_LEFT" prefHeight="28.0" prefWidth="360.0">
+                     <children>
+                        <Label text="Don't have an account?">
+                           <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                        </Label>
+                        <Hyperlink fx:id="register_hyperlink" onAction="#switchForms" text="Register here" textFill="CRIMSON">
+                           <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                           <HBox.margin><Insets left="1.0"/></HBox.margin>
+                        </Hyperlink>
+                     </children>
+                  </HBox>
+                  <Label text="Email">
+                     <font><Font name="Inter 18pt SemiBold" size="15.0"/></font>
+                     <VBox.margin><Insets top="40.0"/></VBox.margin>
+                  </Label>
+                  <TextField fx:id="email" onAction="#loginAccount" prefHeight="35.0" promptText="Enter your email" styleClass="fields" stylesheets="@loginDesign.css">
+                     <VBox.margin><Insets top="2.0"/></VBox.margin>
+                  </TextField>
+                  <Label text="Password">
+                     <font><Font name="Inter 18pt SemiBold" size="15.0"/></font>
+                     <VBox.margin><Insets top="20.0"/></VBox.margin>
+                  </Label>
+                  <PasswordField fx:id="password" onAction="#loginAccount" prefHeight="35.0" promptText="Enter your password" styleClass="fields" stylesheets="@loginDesign.css">
+                     <VBox.margin><Insets top="2.0"/></VBox.margin>
+                  </PasswordField>
+                  <HBox alignment="CENTER_RIGHT" prefWidth="357.0">
+                     <VBox.margin><Insets top="4.0"/></VBox.margin>
+                     <children>
+                        <Hyperlink fx:id="forgotPasswordLink" onAction="#goToPasswordRecovery" text="Forgot Password?" textFill="CRIMSON">
+                           <font><Font name="Inter 18pt Regular" size="12.0"/></font>
+                        </Hyperlink>
+                     </children>
+                  </HBox>
+                  <Button fx:id="signIn_btn" mnemonicParsing="false" onAction="#loginAccount" prefHeight="40.0" prefWidth="357.0" styleClass="signIn-btn" stylesheets="@loginDesign.css" text="Sign In">
+                     <VBox.margin><Insets top="20.0"/></VBox.margin>
+                  </Button>
+               </children>
+               <padding><Insets left="40.0" right="40.0"/></padding>
+            </VBox>
+
+            <!-- ── Left: Register Form ── -->
+            <VBox fx:id="createAccount_page" prefHeight="620.0" prefWidth="420.0" styleClass="left-form" stylesheets="@loginDesign.css" visible="false">
+               <children>
+                  <HBox alignment="BOTTOM_CENTER" prefHeight="50.0" prefWidth="320.0">
+                     <children>
+                        <Label text="Create Customer Account" textFill="CRIMSON">
+                           <font><Font name="Inter 18pt Bold" size="20.0"/></font>
+                        </Label>
+                     </children>
+                  </HBox>
+                  <Label text="Full Name">
+                     <font><Font name="Inter 18pt SemiBold" size="15.0"/></font>
+                     <VBox.margin><Insets top="20.0"/></VBox.margin>
+                  </Label>
+                  <TextField fx:id="register_fullName" prefHeight="35.0" promptText="Enter full name" styleClass="fields" stylesheets="@loginDesign.css">
+                     <VBox.margin><Insets top="2.0"/></VBox.margin>
+                  </TextField>
+                  <HBox prefHeight="56.0" prefWidth="340.0">
+                     <children>
+                        <VBox prefHeight="66.0" prefWidth="140.0">
+                           <children>
+                              <Label text="Gender">
+                                 <font><Font name="Inter 18pt SemiBold" size="15.0"/></font>
+                              </Label>
+                              <ComboBox fx:id="register_gender" prefHeight="35.0" prefWidth="346.0" promptText="Select..." styleClass="comboBox" stylesheets="@loginDesign.css">
+                                 <VBox.margin><Insets top="2.0"/></VBox.margin>
+                              </ComboBox>
+                           </children>
+                        </VBox>
+                        <VBox prefHeight="56.0" prefWidth="189.0">
+                           <children>
+                              <Label text="Contact No.">
+                                 <font><Font name="Inter 18pt SemiBold" size="15.0"/></font>
+                              </Label>
+                              <TextField fx:id="register_contactNo" prefHeight="35.0" promptText="Enter contact number" styleClass="fields" stylesheets="@loginDesign.css">
+                                 <VBox.margin><Insets top="2.0"/></VBox.margin>
+                              </TextField>
+                           </children>
+                           <HBox.margin><Insets left="10.0"/></HBox.margin>
+                        </VBox>
+                     </children>
+                     <VBox.margin><Insets top="10.0"/></VBox.margin>
+                  </HBox>
+                  <Label text="Email Address">
+                     <font><Font name="Inter 18pt SemiBold" size="15.0"/></font>
+                     <VBox.margin><Insets top="10.0"/></VBox.margin>
+                  </Label>
+                  <TextField fx:id="register_emailAdd" prefHeight="35.0" promptText="Enter valid email address" styleClass="fields" stylesheets="@loginDesign.css">
+                     <VBox.margin><Insets top="2.0"/></VBox.margin>
+                  </TextField>
+                  <Label text="District">
+                     <font><Font name="Inter 18pt SemiBold" size="15.0"/></font>
+                     <VBox.margin><Insets top="10.0"/></VBox.margin>
+                  </Label>
+                  <ComboBox fx:id="register_district" prefHeight="35.0" prefWidth="346.0" promptText="Select..." styleClass="comboBox" stylesheets="@loginDesign.css"/>
+                  <Label text="Address">
+                     <font><Font name="Inter 18pt SemiBold" size="15.0"/></font>
+                     <VBox.margin><Insets top="10.0"/></VBox.margin>
+                  </Label>
+                  <TextField fx:id="register_address" prefHeight="35.0" promptText="Enter your complete address" styleClass="fields" stylesheets="@loginDesign.css">
+                     <VBox.margin><Insets top="2.0"/></VBox.margin>
+                  </TextField>
+                  <Label text="Password">
+                     <font><Font name="Inter 18pt SemiBold" size="15.0"/></font>
+                     <VBox.margin><Insets top="10.0"/></VBox.margin>
+                  </Label>
+                  <PasswordField fx:id="register_password" prefHeight="35.0" promptText="Enter atleast 8 characters" styleClass="fields" stylesheets="@loginDesign.css">
+                     <VBox.margin><Insets top="2.0"/></VBox.margin>
+                  </PasswordField>
+                  <HBox alignment="CENTER_LEFT" prefHeight="22.0" prefWidth="320.0">
+                     <children>
+                        <CheckBox fx:id="register_radioBtn" mnemonicParsing="false">
+                           <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                        </CheckBox>
+                        <Label text="I agree and accept the">
+                           <font><Font name="Inter 18pt Regular" size="12.0"/></font>
+                           <HBox.margin><Insets left="5.0"/></HBox.margin>
+                        </Label>
+                        <Label onMouseClicked="#termsAndConditions" text="Terms and Conditions" textFill="CRIMSON">
+                           <font><Font name="Inter 18pt Regular" size="12.0"/></font>
+                           <HBox.margin><Insets left="3.0"/></HBox.margin>
+                           <cursor><Cursor fx:constant="HAND"/></cursor>
+                        </Label>
+                        <Label text=".">
+                           <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                        </Label>
+                     </children>
+                     <VBox.margin><Insets top="5.0"/></VBox.margin>
+                  </HBox>
+                  <Button fx:id="register_registerBtn" mnemonicParsing="false" onAction="#createCustomerAccount" prefHeight="40.0" prefWidth="353.0" styleClass="signIn-btn" stylesheets="@loginDesign.css" text="Register">
+                     <VBox.margin><Insets top="35.0"/></VBox.margin>
+                  </Button>
+                  <HBox alignment="CENTER" prefHeight="28.0" prefWidth="360.0">
+                     <children>
+                        <Label text="Already have an account?">
+                           <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                        </Label>
+                        <Hyperlink fx:id="signIn_hyperlink" onAction="#switchForms" text="Sign In" textFill="CRIMSON">
+                           <font><Font name="Inter 18pt Regular" size="13.0"/></font>
+                           <HBox.margin><Insets left="1.0"/></HBox.margin>
+                        </Hyperlink>
+                     </children>
+                     <VBox.margin><Insets top="7.0"/></VBox.margin>
+                  </HBox>
+               </children>
+               <padding><Insets left="40.0" right="40.0"/></padding>
+            </VBox>
+
+            <!-- ── Right: Brand Panel ── -->
+            <VBox alignment="TOP_CENTER" layoutX="420.0" prefHeight="620.0" prefWidth="420.0" styleClass="right-form" stylesheets="@loginDesign.css">
+               <children>
+
+                  <!-- X close button — top right, white square with red X -->
+                  <Button mnemonicParsing="false" onAction="#close"
+                          prefHeight="28.0" prefWidth="30.0"
+                          styleClass="close-btn" stylesheets="@loginDesign.css">
+                     <VBox.margin><Insets left="370.0" top="10.0"/></VBox.margin>
+                     <graphic>
+                        <Label text="✕" style="-fx-text-fill: #DC143C; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 0;"/>
+                     </graphic>
+                  </Button>
+
+                  <!-- Logo -->
+                  <ImageView fitHeight="150.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+                     <image><Image url="@images/logo.png"/></image>
+                     <VBox.margin><Insets top="150.0"/></VBox.margin>
+                  </ImageView>
+
+                  <!-- Brand name -->
+                  <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Dagan Courier Service">
+                     <font><Font name="Inter 18pt Bold" size="20.0"/></font>
+                  </Text>
+
+               </children>
+            </VBox>
+
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

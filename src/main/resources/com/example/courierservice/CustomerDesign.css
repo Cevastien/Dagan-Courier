@@ -1,0 +1,454 @@
+.round-sides {
+    -fx-background-radius: 5px;
+}
+
+.round-top {
+    -fx-background-radius: 5px 5px 0px 0px;
+}
+
+.round-bottom {
+    -fx-background-radius: 0px 0px 5px 5px;
+}
+
+.white-color-1 {
+    -fx-background-color: white;
+}
+
+.white-color-2 {
+    -fx-background-color: #E3E2E3;
+}
+
+.white-color-3 {
+    -fx-background-color: #f2f2f2;
+}
+
+.red-color {
+    -fx-background-color: #DC2625;
+}
+
+.myShipmentsBtn {
+    -fx-background-color: transparent;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-text-fill: #333333;
+    -fx-background-radius: 5px;
+}
+
+.myShipmentsBtn:hover {
+    -fx-background-color: #E3E2E3;
+}
+
+.shipNowBtn {
+    -fx-background-color: #DC2625;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+}
+
+.getStartedBtn {
+    -fx-background-color: #ffa31a;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+}
+
+.fields {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #333333;
+    -fx-border-radius: 5px;
+    -fx-border-width: 0.3px;
+    -fx-font-family: Inter;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+    -fx-padding: 0px 10px 0px 10px;
+}
+
+.comboBox {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #333333;
+    -fx-border-radius: 5px;
+    -fx-border-width: 0.3px;
+    -fx-font-family: Inter;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+    -fx-cursor: hand;
+}
+
+.card {
+    -fx-background-radius: 5px;
+    -fx-background-color: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.1), 1.0, 0.0, 1.0, 1.0);
+}
+
+.placeOrderBtn {
+    -fx-background-color: #DC2625;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.confirm-btn {
+    -fx-background-color: #DC2625;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+}
+
+.orderCardForm {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #DC2625;
+    -fx-border-radius: 5px;
+    -fx-border-width: 0.3px;
+}
+
+/* ── Profile Dropdown Menu ── */
+.profile-menu {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #E3E2E3;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 6.0, 0.0, 0.0, 3.0);
+    -fx-padding: 4px 0px;
+}
+
+.profile-menu .menu-item {
+    -fx-background-color: transparent;
+    -fx-padding: 8px 20px;
+    -fx-cursor: hand;
+}
+
+.profile-menu .menu-item:hover {
+    -fx-background-color: #f2f2f2;
+}
+
+.profile-menu .menu-item .label {
+    -fx-font-family: "Inter 18pt";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.profile-menu .menu-item-signout .label {
+    -fx-text-fill: #DC2625;
+}
+
+.profile-menu .menu-item-signout:hover {
+    -fx-background-color: #fff0f0;
+}
+
+.profile-menu .separator .line {
+    -fx-border-color: #E3E2E3;
+    -fx-border-width: 0.5px;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Confirmation & Payment Screens
+   ══════════════════════════════════════════════════════════════ */
+
+.confirm-card {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #E3E2E3;
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.06), 4.0, 0.0, 0.0, 2.0);
+}
+
+.total-banner {
+    -fx-background-color: #DC2625;
+    -fx-background-radius: 5px;
+}
+
+.back-btn {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #E3E2E3;
+    -fx-border-radius: 5px;
+    -fx-border-width: 1.5px;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-text-fill: #333333;
+}
+
+.back-btn:hover {
+    -fx-background-color: #f2f2f2;
+    -fx-border-color: #333333;
+}
+
+/* ── Step Indicator Circles ── */
+.step-circle-done {
+    -fx-background-color: #DC2625;
+    -fx-background-radius: 50%;
+    -fx-min-width: 26px;
+    -fx-min-height: 26px;
+    -fx-max-width: 26px;
+    -fx-max-height: 26px;
+    -fx-alignment: center;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-text-fill: white;
+}
+
+.step-circle-active {
+    -fx-background-color: #DC2625;
+    -fx-background-radius: 50%;
+    -fx-min-width: 26px;
+    -fx-min-height: 26px;
+    -fx-max-width: 26px;
+    -fx-max-height: 26px;
+    -fx-alignment: center;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-text-fill: white;
+    -fx-border-color: #DC2625;
+    -fx-border-radius: 50%;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(three-pass-box, rgba(220, 38, 37, 0.4), 6.0, 0.0, 0.0, 0.0);
+}
+
+.step-circle-inactive {
+    -fx-background-color: #E3E2E3;
+    -fx-background-radius: 50%;
+    -fx-min-width: 26px;
+    -fx-min-height: 26px;
+    -fx-max-width: 26px;
+    -fx-max-height: 26px;
+    -fx-alignment: center;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-text-fill: #999999;
+}
+
+.step-label-done {
+    -fx-text-fill: #DC2625;
+}
+
+.step-label-active {
+    -fx-text-fill: #DC2625;
+}
+
+.step-label-inactive {
+    -fx-text-fill: #999999;
+}
+
+/* ── Payment Method Cards ── */
+.payment-card {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #E3E2E3;
+    -fx-border-radius: 8px;
+    -fx-border-width: 2px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.06), 4.0, 0.0, 0.0, 2.0);
+}
+
+.payment-card:hover {
+    -fx-border-color: #DC2625;
+    -fx-effect: dropshadow(three-pass-box, rgba(220, 38, 37, 0.15), 8.0, 0.0, 0.0, 2.0);
+}
+
+.payment-card-selected {
+    -fx-background-color: #fff5f5;
+    -fx-background-radius: 8px;
+    -fx-border-color: #DC2625;
+    -fx-border-radius: 8px;
+    -fx-border-width: 2px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(220, 38, 37, 0.2), 8.0, 0.0, 0.0, 2.0);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   DRIVER CARDS
+   ══════════════════════════════════════════════════════════════ */
+
+.card-accent-pending {
+    -fx-background-color: #DC2625;
+    -fx-background-radius: 5px 5px 0 0;
+}
+
+.driver-card-header-band {
+    -fx-background-color: #fafafa;
+    -fx-border-color: transparent transparent #E3E2E3 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.driver-card-header-icon {
+    -fx-background-color: #fff1f1;
+    -fx-background-radius: 6px;
+    -fx-border-color: #fecaca;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+}
+
+.driver-card-header-lbl {
+    -fx-text-fill: #DC2625;
+}
+
+.driver-card-header-val {
+    -fx-text-fill: #1E293B;
+}
+
+.driver-badge-neutral {
+    -fx-background-color: #f3f4f6;
+    -fx-background-radius: 20px;
+    -fx-border-color: #E3E2E3;
+    -fx-border-radius: 20px;
+    -fx-border-width: 1px;
+}
+
+.driver-badge-dot-gray {
+    -fx-background-color: #9ca3af;
+    -fx-background-radius: 4px;
+    -fx-min-width: 8px;
+    -fx-min-height: 8px;
+    -fx-max-width: 8px;
+    -fx-max-height: 8px;
+    -fx-pref-width: 8px;
+    -fx-pref-height: 8px;
+}
+
+.driver-badge-dot-red {
+    -fx-background-color: #DC2625;
+    -fx-background-radius: 4px;
+    -fx-min-width: 8px;
+    -fx-min-height: 8px;
+    -fx-max-width: 8px;
+    -fx-max-height: 8px;
+    -fx-pref-width: 8px;
+    -fx-pref-height: 8px;
+}
+
+.driver-badge-dot-yellow {
+    -fx-background-color: #f59e0b;
+    -fx-background-radius: 4px;
+    -fx-min-width: 8px;
+    -fx-min-height: 8px;
+    -fx-max-width: 8px;
+    -fx-max-height: 8px;
+    -fx-pref-width: 8px;
+    -fx-pref-height: 8px;
+}
+
+.driver-badge-text {
+    -fx-text-fill: #374151;
+}
+
+.driver-section-header-red {
+    -fx-background-color: #fff1f1;
+    -fx-background-radius: 5px;
+    -fx-border-color: #fecaca;
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+}
+
+.driver-section-title-red {
+    -fx-text-fill: #DC2625;
+}
+
+.driver-section-header-green {
+    -fx-background-color: #f0fdf4;
+    -fx-background-radius: 5px;
+    -fx-border-color: #bbf7d0;
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+}
+
+.driver-section-title-green {
+    -fx-text-fill: #15803d;
+}
+
+.driver-info-lbl-red {
+    -fx-text-fill: #DC2625;
+    -fx-min-width: 60px;
+}
+
+.driver-info-lbl-green {
+    -fx-text-fill: #15803d;
+    -fx-min-width: 60px;
+}
+
+.driver-info-val {
+    -fx-text-fill: #1E293B;
+}
+
+.driver-chips-row {
+    -fx-background-color: #fafafa;
+    -fx-border-color: #E3E2E3 transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+}
+
+.driver-chip {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #E3E2E3;
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+}
+
+.driver-chip-lbl {
+    -fx-text-fill: #9ca3af;
+}
+
+.driver-chip-val {
+    -fx-text-fill: #374151;
+}
+
+.driver-btn-dark {
+    -fx-background-color: #1E293B;
+    -fx-background-radius: 5px;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.driver-btn-dark:hover {
+    -fx-background-color: #0f172a;
+}
+
+.driver-btn-muted {
+    -fx-background-color: #6b7280;
+    -fx-background-radius: 5px;
+    -fx-font-family: "Inter 18pt";
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.driver-btn-muted:hover {
+    -fx-background-color: #4b5563;
+}

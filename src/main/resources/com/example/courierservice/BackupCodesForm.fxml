@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity"
+           minHeight="-Infinity" minWidth="-Infinity"
+           prefWidth="588.0"
+           styleClass="root-pane"
+           stylesheets="@BackupCodesDesign.css"
+           style="-fx-background-color: transparent;"
+           xmlns="http://javafx.com/javafx/22"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.courierservice.BackupCodesController">
+    <children>
+        <AnchorPane styleClass="backup-card" style="-fx-background-radius: 10px;">
+            <children>
+
+                <!-- ── Header ── -->
+                <HBox alignment="CENTER" layoutX="0.0" layoutY="0.0"
+                      prefHeight="52.0" prefWidth="560.0"
+                      styleClass="backup-header">
+                    <children>
+                        <FontIcon iconLiteral="fas-key" iconColor="white" iconSize="16"/>
+                        <Label text="Your Backup Recovery Codes" textFill="WHITE">
+                            <font><Font name="Inter 18pt Bold" size="16.0"/></font>
+                            <HBox.margin><Insets left="10.0"/></HBox.margin>
+                        </Label>
+                    </children>
+                </HBox>
+
+                <!-- ── Body ── -->
+                <VBox layoutX="0.0" layoutY="52.0" prefWidth="560.0"
+                      styleClass="backup-body" spacing="0.0">
+                    <children>
+
+                        <!-- Warning box -->
+                        <VBox styleClass="warning-box">
+                            <VBox.margin><Insets top="20.0" left="24.0" right="24.0"/></VBox.margin>
+                            <children>
+                                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                    <children>
+                                        <FontIcon iconLiteral="fas-exclamation-triangle"
+                                                  iconColor="#DC2625" iconSize="14"/>
+                                        <Label text="CRITICAL WARNING — READ CAREFULLY"
+                                               styleClass="warning-title"/>
+                                    </children>
+                                </HBox>
+                                <Label wrapText="true" styleClass="warning-text"
+                                       maxWidth="480.0"
+                                       text="These 8 codes are the only way to recover your account if you forget your password. We cannot recover them for you. There is no admin reset. There is no email. There is no other way in. If you lose these codes and forget your password, your account is permanently locked forever with no exceptions. Write them down now and keep them somewhere safe.">
+                                    <VBox.margin><Insets top="8.0"/></VBox.margin>
+                                </Label>
+                            </children>
+                        </VBox>
+
+                        <!-- Codes panel -->
+                        <VBox fx:id="codesPanel" visible="false" managed="false" spacing="10.0">
+                            <VBox.margin><Insets top="20.0" left="24.0" right="24.0"/></VBox.margin>
+                            <children>
+
+                                <!-- Section label -->
+                                <Label text="Your 8 backup codes" styleClass="codes-section-label">
+                                    <VBox.margin><Insets bottom="4.0"/></VBox.margin>
+                                </Label>
+
+                                <!-- Codes grid wrapper -->
+                                <VBox styleClass="codes-grid-wrapper">
+                                    <children>
+                                        <GridPane fx:id="codesGrid" hgap="12.0" vgap="10.0"
+                                                  alignment="CENTER">
+                                            <columnConstraints>
+                                                <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0"/>
+                                                <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0"/>
+                                            </columnConstraints>
+                                        </GridPane>
+                                    </children>
+                                </VBox>
+
+                                <!-- Note -->
+                                <Label text="Each code can only be used once. Used codes cannot be reused."
+                                       styleClass="codes-note" wrapText="true"/>
+
+                            </children>
+                        </VBox>
+
+                        <!-- Divider -->
+                        <Separator styleClass="section-divider">
+                            <VBox.margin><Insets top="20.0"/></VBox.margin>
+                        </Separator>
+
+                        <!-- Checkbox -->
+                        <CheckBox fx:id="confirmCheckbox"
+                                  onAction="#onCheckboxToggled"
+                                  text="I have written down all 8 codes and stored them somewhere safe."
+                                  styleClass="confirm-checkbox"
+                                  wrapText="true">
+                            <VBox.margin><Insets top="16.0" left="24.0" right="24.0"/></VBox.margin>
+                        </CheckBox>
+
+                        <!-- Continue button -->
+                        <HBox alignment="CENTER">
+                            <VBox.margin><Insets top="14.0" left="24.0" right="24.0" bottom="24.0"/></VBox.margin>
+                            <children>
+                                <Button fx:id="continueBtn"
+                                        mnemonicParsing="false"
+                                        onAction="#onContinue"
+                                        prefHeight="40.0"
+                                        prefWidth="260.0"
+                                        styleClass="continue-btn"
+                                        text="Continue to Dashboard"
+                                        disable="true"/>
+                            </children>
+                        </HBox>
+
+                    </children>
+                </VBox>
+
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>

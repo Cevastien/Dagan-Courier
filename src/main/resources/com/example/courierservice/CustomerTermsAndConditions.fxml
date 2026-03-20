@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="620.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ScrollPane prefHeight="620.0" prefWidth="500.0">
+         <content>
+            <VBox alignment="TOP_CENTER" prefHeight="640.0" prefWidth="484.0">
+               <children>
+                  <Label text="Dagan Courier Service Terms and Conditions" textFill="CRIMSON">
+                     <font>
+                        <Font name="Inter 18pt SemiBold" size="20.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets top="30.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label text="By using the services of Dagan Courier Service, you agree to comply with these terms and conditions. Dagan Courier Service does not accept responsibility for damages caused by improper packaging or mislabeling. Prohibited items, including but not limited to explosives, illegal substances, firearms, and perishable goods without adequate packaging, must not be sent. Any attempt to ship restricted items may result in legal action and forfeiture of the parcel." textAlignment="JUSTIFY" wrapText="true">
+                     <VBox.margin>
+                        <Insets left="20.0" right="20.0" top="20.0" />
+                     </VBox.margin>
+                     <font>
+                        <Font name="Inter 18pt SemiBold" size="13.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="30.0" layoutY="86.0" text="While Dagan Courier Service strives to provide reliable and timely delivery, all delivery times are estimates and are subject to factors beyond our control, such as weather, traffic conditions, or unforeseen delays. Clients are encouraged to insure high-value items as the Company’s liability for loss or damage is limited to the amount specified under the applicable insurance policy, if any. Claims for loss or damage must be reported within 48 hours of delivery and accompanied by relevant documentation, such as receipts or photos." textAlignment="JUSTIFY" wrapText="true">
+                     <font>
+                        <Font name="Inter 18pt SemiBold" size="13.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="20.0" right="20.0" top="15.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label layoutX="30.0" layoutY="218.0" text="Deliveries will be made to the address specified at the time of booking, and it is the client’s responsibility to ensure someone is available to receive the parcel. If the recipient is unavailable, additional fees may apply for redelivery. Cancellations must be requested before dispatch, and any applicable refunds will be processed within 7-14 business days." textAlignment="JUSTIFY" wrapText="true">
+                     <font>
+                        <Font name="Inter 18pt SemiBold" size="13.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="20.0" right="20.0" top="15.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label layoutX="30.0" layoutY="350.0" prefWidth="444.0" text="Dagan Courier Service values your privacy and is committed to protecting your personal information. Data collected during the booking process will be used solely for service delivery and will not be shared with third parties without your consent, except as required by law. By using our services, you acknowledge that you have read, understood, and accepted these terms and conditions, which may be amended by the Company at its discretion. Any updates will be communicated to clients in a timely manner. These terms are governed by the laws of the jurisdiction in which Dagan Courier Service operates." textAlignment="JUSTIFY" wrapText="true">
+                     <font>
+                        <Font name="Inter 18pt SemiBold" size="13.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="20.0" right="20.0" top="15.0" />
+                     </VBox.margin>
+                  </Label>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+   </children>
+</AnchorPane>
